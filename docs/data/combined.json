@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:47:31.496Z",
+  "generatedAt": "2026-12-10T19:25:17.127Z",
   "showings": [
     {
       "cinema": "Prince Charles Cinema",
@@ -13,842 +13,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628659/"
     },
     {
-      "cinema": "Barbican Cinema",
-      "film": "Preschool Pics: Wintry Worlds",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dateTime": "2026-12-09T10:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3674001"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Behemoth!",
-      "date": "2026-12-09",
-      "time": "17:25",
-      "dateTime": "2026-12-09T17:25:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-09T19:32:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3865002"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-09",
-      "time": "17:45",
-      "dateTime": "2026-12-09T17:45:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-09T19:14:00",
-      "format": "sing-along",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628019/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "17:45",
-      "dateTime": "2026-12-09T17:45:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-09T20:39:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124837/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-09",
-      "time": "17:45",
-      "dateTime": "2026-12-09T17:45:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-09T20:06:00",
-      "format": "CAP, AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3868201"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-09",
-      "time": "17:50",
-      "dateTime": "2026-12-09T17:50:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-09T19:40:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3864603"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Life on the Horn (2020) + Faya Dayi (2021) + Intro - Whose Land? Whose Lens?",
-      "date": "2026-12-09",
-      "time": "18:00",
-      "dateTime": "2026-12-09T18:00:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2026-12-09T20:00:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13487"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-09",
-      "time": "18:10",
-      "dateTime": "2026-12-09T18:10:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-09T20:32:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18566/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "JUST LOOK UP",
-      "date": "2026-12-09",
-      "time": "18:20",
-      "dateTime": "2026-12-09T18:20:00",
-      "runtimeMinutes": 95,
-      "endDateTime": "2026-12-09T19:55:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3212416.TcsSection_1299"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "For The Plasma",
-      "date": "2026-12-09",
-      "time": "18:30",
-      "dateTime": "2026-12-09T18:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/uk-premiere-for-the-plasma"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "100 SUNSET + Intro",
-      "date": "2026-12-09",
-      "time": "18:30",
-      "dateTime": "2026-12-09T18:30:00",
-      "runtimeMinutes": 99,
-      "endDateTime": "2026-12-09T20:09:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3211020.TcsSection_936"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Barbican Film Quiz",
-      "date": "2026-12-09",
-      "time": "18:45",
-      "dateTime": "2026-12-09T18:45:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3848201"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "ALL THESE SLEEPLESS NIGHTS presented by Jellied Reels",
-      "date": "2026-12-09",
-      "time": "18:45",
-      "dateTime": "2026-12-09T18:45:00",
-      "runtimeMinutes": 100,
-      "endDateTime": "2026-12-09T20:25:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18007/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Fjord + Sebastian Stan Q+A",
-      "date": "2026-12-09",
-      "time": "19:00",
-      "dateTime": "2026-12-09T19:00:00",
-      "runtimeMinutes": 166,
-      "endDateTime": "2026-12-09T21:46:00",
-      "format": "2D, ad-trailer, Q+A",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124663/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Hunger Games: Sunrise On The Reaping",
-      "date": "2026-12-09",
-      "time": "19:25",
-      "dateTime": "2026-12-09T19:25:00",
-      "runtimeMinutes": 158,
-      "endDateTime": "2026-12-09T22:03:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14865"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "dateTime": "2026-12-09T19:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-09T22:24:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124581/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "dateTime": "2026-12-09T19:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-09T22:24:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14856"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-09",
-      "time": "19:50",
-      "dateTime": "2026-12-09T19:50:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-09T22:25:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124595/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Bar Trash: WATERWORLD (1995)",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "dateTime": "2026-12-09T20:00:00",
-      "runtimeMinutes": 195,
-      "endDateTime": "2026-12-09T23:15:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14794"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "dateTime": "2026-12-09T20:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-09T22:54:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14860"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "20:05",
-      "dateTime": "2026-12-09T20:05:00",
-      "runtimeMinutes": 175,
-      "endDateTime": "2026-12-09T23:00:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3866602"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-09",
-      "time": "20:10",
-      "dateTime": "2026-12-09T20:10:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-09T22:00:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124590/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-09",
-      "time": "20:10",
-      "dateTime": "2026-12-09T20:10:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-09T22:45:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3866405"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Behemoth!",
-      "date": "2026-12-09",
-      "time": "20:15",
-      "dateTime": "2026-12-09T20:15:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-09T22:22:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124588/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Your Mother Your Mother Your Mother",
-      "date": "2026-12-09",
-      "time": "20:15",
-      "dateTime": "2026-12-09T20:15:00",
-      "runtimeMinutes": 111,
-      "endDateTime": "2026-12-09T22:06:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124583/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "You've Got Mail",
-      "date": "2026-12-09",
-      "time": "20:25",
-      "dateTime": "2026-12-09T20:25:00",
-      "runtimeMinutes": 116,
-      "endDateTime": "2026-12-09T22:21:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628063/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-09",
-      "time": "20:25",
-      "dateTime": "2026-12-09T20:25:00",
-      "runtimeMinutes": 159,
-      "endDateTime": "2026-12-09T23:04:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14858"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "FILIPIÑANA",
-      "date": "2026-12-09",
-      "time": "20:25",
-      "dateTime": "2026-12-09T20:25:00",
-      "runtimeMinutes": 101,
-      "endDateTime": "2026-12-09T22:06:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281096.TcsSection_1299"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Behemoth!",
-      "date": "2026-12-09",
-      "time": "20:40",
-      "dateTime": "2026-12-09T20:40:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-09T22:47:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3866801"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Le Pont du Nord",
-      "date": "2026-12-09",
-      "time": "20:40",
-      "dateTime": "2026-12-09T20:40:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/stevenin-le-pont-du-nord"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Holdovers",
-      "date": "2026-12-09",
-      "time": "20:45",
-      "dateTime": "2026-12-09T20:45:00",
-      "runtimeMinutes": 134,
-      "endDateTime": "2026-12-09T22:59:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628062/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "MINOTAUR",
-      "date": "2026-12-09",
-      "time": "20:45",
-      "dateTime": "2026-12-09T20:45:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-09T23:07:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281094.TcsSection_936"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "American Doctor",
-      "date": "2026-12-09",
-      "time": "21:00",
-      "dateTime": "2026-12-09T21:00:00",
-      "runtimeMinutes": 93,
-      "endDateTime": "2026-12-09T22:33:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D54A3C243-36D8-49EA-9583-05646DEC1FF7%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "BEHEMOTH!",
-      "date": "2026-12-09",
-      "time": "21:00",
-      "dateTime": "2026-12-09T21:00:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-09T23:07:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14863"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-09",
-      "time": "21:00",
-      "dateTime": "2026-12-09T21:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-09T23:54:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18567/"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "11:00",
-      "dateTime": "2026-12-10T11:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T13:54:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/parent-baby/18568/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-10",
-      "time": "11:20",
-      "dateTime": "2026-12-10T11:20:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-10T13:10:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124600/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Behemoth!",
-      "date": "2026-12-10",
-      "time": "11:30",
-      "dateTime": "2026-12-10T11:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-10T13:37:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124601/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Ray Gunn",
-      "date": "2026-12-10",
-      "time": "11:30",
-      "dateTime": "2026-12-10T11:30:00",
-      "runtimeMinutes": 119,
-      "endDateTime": "2026-12-10T13:29:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124646/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "11:30",
-      "dateTime": "2026-12-10T11:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T14:24:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124619/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Minotaur",
-      "date": "2026-12-10",
-      "time": "11:40",
-      "dateTime": "2026-12-10T11:40:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-10T14:01:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124602/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-10",
-      "time": "12:00",
-      "dateTime": "2026-12-10T12:00:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-10T14:22:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18569/show"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Who Killed Alex Odeh?",
-      "date": "2026-12-10",
-      "time": "12:10",
-      "dateTime": "2026-12-10T12:10:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/who-killed-alex-odeh"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Love Actually",
-      "date": "2026-12-10",
-      "time": "12:15",
-      "dateTime": "2026-12-10T12:15:00",
-      "runtimeMinutes": 135,
-      "endDateTime": "2026-12-10T14:30:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628028/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Nightmare Before Christmas",
-      "date": "2026-12-10",
-      "time": "12:30",
-      "dateTime": "2026-12-10T12:30:00",
-      "runtimeMinutes": 73,
-      "endDateTime": "2026-12-10T13:43:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628067/"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "My Wife Cries",
-      "date": "2026-12-10",
-      "time": "13:15",
-      "dateTime": "2026-12-10T13:15:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-my-wife-cries"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-10",
-      "time": "13:25",
-      "dateTime": "2026-12-10T13:25:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-10T15:15:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3867801"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Fjord",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "dateTime": "2026-12-10T13:30:00",
-      "runtimeMinutes": 146,
-      "endDateTime": "2026-12-10T15:56:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124661/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Your Mother Your Mother Your Mother",
-      "date": "2026-12-10",
-      "time": "14:00",
-      "dateTime": "2026-12-10T14:00:00",
-      "runtimeMinutes": 111,
-      "endDateTime": "2026-12-10T15:51:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124659/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Everything Else is Noise",
-      "date": "2026-12-10",
-      "time": "14:00",
-      "dateTime": "2026-12-10T14:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Primetime",
-      "date": "2026-12-10",
-      "time": "14:20",
-      "dateTime": "2026-12-10T14:20:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-10T16:10:00",
-      "format": "HOHSub, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124645/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-10",
-      "time": "14:30",
-      "dateTime": "2026-12-10T14:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-10T17:05:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124614/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "BEHEMOTH!",
-      "date": "2026-12-10",
-      "time": "14:30",
-      "dateTime": "2026-12-10T14:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-10T16:37:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14820"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-10",
-      "time": "14:35",
-      "dateTime": "2026-12-10T14:35:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-10T16:56:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3867802"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Hunger Games: Sunrise On The Reaping",
-      "date": "2026-12-10",
-      "time": "14:35",
-      "dateTime": "2026-12-10T14:35:00",
-      "runtimeMinutes": 158,
-      "endDateTime": "2026-12-10T17:13:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14873"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Meet Me in St. Louis",
-      "date": "2026-12-10",
-      "time": "14:45",
-      "dateTime": "2026-12-10T14:45:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-10T16:38:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628071/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-10",
-      "time": "15:00",
-      "dateTime": "2026-12-10T15:00:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-10T16:57:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124607/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "15:00",
-      "dateTime": "2026-12-10T15:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T17:54:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18570/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Wildwood",
-      "date": "2026-12-10",
-      "time": "15:05",
-      "dateTime": "2026-12-10T15:05:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-10T17:15:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14874"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-10",
-      "time": "15:15",
-      "dateTime": "2026-12-10T15:15:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-10T16:44:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628021/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "15:15",
-      "dateTime": "2026-12-10T15:15:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T18:09:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124608/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "15:15",
-      "dateTime": "2026-12-10T15:15:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/you-can-see-everything"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Magellan",
-      "date": "2026-12-10",
-      "time": "15:30",
-      "dateTime": "2026-12-10T15:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/magellan"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Behemoth!",
-      "date": "2026-12-10",
-      "time": "15:45",
-      "dateTime": "2026-12-10T15:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-10T17:52:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3865004"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "15:50",
-      "dateTime": "2026-12-10T15:50:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T18:44:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14867"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Your Mother Your Mother Your Mother",
-      "date": "2026-12-10",
-      "time": "16:30",
-      "dateTime": "2026-12-10T16:30:00",
-      "runtimeMinutes": 111,
-      "endDateTime": "2026-12-10T18:21:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124660/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-10",
-      "time": "16:45",
-      "dateTime": "2026-12-10T16:45:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-10T19:20:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124644/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Fjord",
-      "date": "2026-12-10",
-      "time": "17:00",
-      "dateTime": "2026-12-10T17:00:00",
-      "runtimeMinutes": 146,
-      "endDateTime": "2026-12-10T19:26:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124603/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-10",
-      "time": "17:05",
-      "dateTime": "2026-12-10T17:05:00",
-      "runtimeMinutes": 159,
-      "endDateTime": "2026-12-10T19:44:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14869"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "17:25",
-      "dateTime": "2026-12-10T17:25:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T20:19:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14871"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "National Lampoon's Christmas Vacation",
-      "date": "2026-12-10",
-      "time": "17:30",
-      "dateTime": "2026-12-10T17:30:00",
-      "runtimeMinutes": 97,
-      "endDateTime": "2026-12-10T19:07:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628068/"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-10",
-      "time": "17:35",
-      "dateTime": "2026-12-10T17:35:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-10T19:25:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3867201"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-10",
-      "time": "17:45",
-      "dateTime": "2026-12-10T17:45:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-10T19:14:00",
-      "format": "sing-along",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628020/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Ray Gunn",
-      "date": "2026-12-10",
-      "time": "17:45",
-      "dateTime": "2026-12-10T17:45:00",
-      "runtimeMinutes": 119,
-      "endDateTime": "2026-12-10T19:44:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124604/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "18:00",
-      "dateTime": "2026-12-10T18:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T20:54:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124643/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Last Tango In Paris Presented by the Cult Classic Collective",
-      "date": "2026-12-10",
-      "time": "18:00",
-      "dateTime": "2026-12-10T18:00:00",
-      "runtimeMinutes": 136,
-      "endDateTime": "2026-12-10T20:16:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14347"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "JUST LOOK UP",
       "date": "2026-12-10",
@@ -858,39 +22,6 @@
       "endDateTime": "2026-12-10T19:55:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3212417.TcsSection_1299"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Two (Re-Release 2026)",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "dateTime": "2026-12-10T18:30:00",
-      "runtimeMinutes": 175,
-      "endDateTime": "2026-12-10T21:25:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124460/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Mirage",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "dateTime": "2026-12-10T18:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-mirage"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Dr. Akagi",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "dateTime": "2026-12-10T18:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/imamura-dr-akagi"
     },
     {
       "cinema": "The Castle Cinema",
@@ -913,28 +44,6 @@
       "endDateTime": "2026-12-10T20:16:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281098.TcsSection_936"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "dateTime": "2026-12-10T19:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-10T21:54:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124615/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Minotaur",
-      "date": "2026-12-10",
-      "time": "19:15",
-      "dateTime": "2026-12-10T19:15:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-10T21:36:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124612/seats"
     },
     {
       "cinema": "Genesis Cinema",
@@ -1553,6 +662,17 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3884001"
     },
     {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Muppet Christmas Carol",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "dateTime": "2026-12-11T18:00:00",
+      "runtimeMinutes": 89,
+      "endDateTime": "2026-12-11T19:29:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628075/"
+    },
+    {
       "cinema": "Picturehouse Central",
       "film": "Tutu",
       "date": "2026-12-11",
@@ -1604,7 +724,7 @@
       "dateTime": "2026-12-11T18:30:00",
       "runtimeMinutes": null,
       "endDateTime": null,
-      "format": "Cinema 1",
+      "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
     },
     {
@@ -1637,7 +757,7 @@
       "dateTime": "2026-12-11T19:00:00",
       "runtimeMinutes": null,
       "endDateTime": null,
-      "format": "Cinema 2",
+      "format": "Cinema 1",
       "bookingUrl": "https://www.ica.art/films/you-can-see-everything"
     },
     {
@@ -1824,7 +944,7 @@
       "dateTime": "2026-12-11T20:45:00",
       "runtimeMinutes": null,
       "endDateTime": null,
-      "format": "Cinema 1",
+      "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/off-circuit-my-wife-cries"
     },
     {
@@ -2532,17 +1652,6 @@
       "bookingUrl": "https://www.ica.art/films/you-can-see-everything"
     },
     {
-      "cinema": "Rio Cinema",
-      "film": "YOU CAN SEE EVERYTHING",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "dateTime": "2026-12-12T19:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-12T21:54:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377844.TcsSection_936"
-    },
-    {
       "cinema": "Genesis Cinema",
       "film": "I See Buildings Fall Like Lightning",
       "date": "2026-12-12",
@@ -2574,6 +1683,17 @@
       "endDateTime": "2026-12-12T22:09:00",
       "format": "2D, Audio D, Picture Do",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124712/seats"
+    },
+    {
+      "cinema": "Rio Cinema",
+      "film": "YOU CAN SEE EVERYTHING",
+      "date": "2026-12-12",
+      "time": "19:20",
+      "dateTime": "2026-12-12T19:20:00",
+      "runtimeMinutes": 174,
+      "endDateTime": "2026-12-12T22:14:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377844.TcsSection_936"
     },
     {
       "cinema": "Genesis Cinema",
@@ -3388,17 +2508,6 @@
       "endDateTime": "2026-12-13T20:15:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14659"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "The Only Living Pickpocket in New York + ScreenTalk",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "dateTime": "2026-12-13T19:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3879001"
     },
     {
       "cinema": "ICA Cinema",
@@ -4271,14 +3380,14 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "Elf",
+      "film": "Ken Russell's The Devils: The Director's Cut",
       "date": "2026-12-15",
       "time": "12:20",
       "dateTime": "2026-12-15T12:20:00",
-      "runtimeMinutes": 97,
-      "endDateTime": "2026-12-15T13:57:00",
+      "runtimeMinutes": 114,
+      "endDateTime": "2026-12-15T14:14:00",
       "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628120/"
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629326/"
     },
     {
       "cinema": "Picturehouse Central",
@@ -4928,6 +4037,17 @@
       "endDateTime": "2026-12-15T23:20:00",
       "format": "S1",
       "bookingUrl": "https://thecastlecinema.com/bookings/18005/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Elf",
+      "date": "2026-12-15",
+      "time": "23:10",
+      "dateTime": "2026-12-15T23:10:00",
+      "runtimeMinutes": 97,
+      "endDateTime": "2026-12-16T00:47:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629323/"
     },
     {
       "cinema": "Picturehouse Central",
@@ -5667,6 +4787,17 @@
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377822.TcsSection_1299"
     },
     {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Holdovers",
+      "date": "2026-12-16",
+      "time": "20:50",
+      "dateTime": "2026-12-16T20:50:00",
+      "runtimeMinutes": 134,
+      "endDateTime": "2026-12-16T23:04:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628129/"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-16",
@@ -5973,17 +5104,6 @@
       "endDateTime": "2026-12-17T17:33:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14939"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-17",
-      "time": "15:45",
-      "dateTime": "2026-12-17T15:45:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-17T18:07:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18625/"
     },
     {
       "cinema": "Picturehouse Central",
@@ -8175,17 +7295,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628169/"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Die Hard [is a Christmas Movie]",
-      "date": "2026-12-22",
-      "time": "15:05",
-      "dateTime": "2026-12-22T15:05:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-22T17:16:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628192/"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "HEXED",
       "date": "2026-12-22",
@@ -8957,17 +8066,6 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "The History of Concrete",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "dateTime": "2026-12-26T17:00:00",
-      "runtimeMinutes": 101,
-      "endDateTime": "2026-12-26T18:41:00",
-      "format": "preview",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628572/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
       "film": "Amelie - 25th Anniversary",
       "date": "2026-12-26",
       "time": "17:15",
@@ -9473,6 +8571,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628438/"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "Dune: Part Three",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "dateTime": "2026-12-30T20:30:00",
+      "runtimeMinutes": 150,
+      "endDateTime": "2026-12-30T23:00:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3852202"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "The Invite",
       "date": "2026-12-30",
@@ -9601,7 +8710,7 @@
       "dateTime": "2027-01-01T14:00:00",
       "runtimeMinutes": 180,
       "endDateTime": "2027-01-01T17:00:00",
-      "format": null,
+      "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629112/"
     },
     {
@@ -10021,6 +9130,17 @@
       "endDateTime": "2027-01-04T19:47:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628595/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "Ink + Q+A with Danny Boyle",
+      "date": "2027-01-04",
+      "time": "18:30",
+      "dateTime": "2027-01-04T18:30:00",
+      "runtimeMinutes": 30,
+      "endDateTime": "2027-01-04T19:00:00",
+      "format": "2D, ad-trailer, Q+A",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125172/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -10516,6 +9636,17 @@
       "endDateTime": "2027-01-08T22:59:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628665/"
+    },
+    {
+      "cinema": "BFI Southbank",
+      "film": "Children of Heaven",
+      "date": "2027-01-09",
+      "time": "12:10",
+      "dateTime": "2027-01-09T12:10:00",
+      "runtimeMinutes": 89,
+      "endDateTime": "2027-01-09T13:39:00",
+      "format": null,
+      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D48FC11FC-D576-4E5A-A1B8-F3214FCC0906%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -12056,6 +11187,17 @@
       "endDateTime": "2027-01-23T13:46:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628843/"
+    },
+    {
+      "cinema": "BFI Southbank",
+      "film": "Children of Heaven",
+      "date": "2027-01-23",
+      "time": "12:05",
+      "dateTime": "2027-01-23T12:05:00",
+      "runtimeMinutes": 89,
+      "endDateTime": "2027-01-23T13:34:00",
+      "format": null,
+      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D0DFBC84B-4A0C-4F60-B9DC-B2E3D0611C35%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "BFI Southbank",
@@ -16029,6 +15171,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628967/"
     },
     {
+      "cinema": "Picturehouse Central",
+      "film": "NT Live: Who's Afraid of Virginia Woolf?",
+      "date": "2027-03-18",
+      "time": "19:00",
+      "dateTime": "2027-03-18T19:00:00",
+      "runtimeMinutes": 220,
+      "endDateTime": "2027-03-18T22:40:00",
+      "format": "2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125171/seats"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Mystery B-Movie",
       "date": "2027-03-20",
@@ -16038,6 +15191,17 @@
       "endDateTime": "2027-03-20T22:22:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628968/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "NT Live: Who's Afraid of Virginia Woolf?",
+      "date": "2027-03-21",
+      "time": "11:00",
+      "dateTime": "2027-03-21T11:00:00",
+      "runtimeMinutes": 220,
+      "endDateTime": "2027-03-21T14:40:00",
+      "format": "2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125170/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -16084,6 +15248,28 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628971/"
     },
     {
+      "cinema": "Picturehouse Central",
+      "film": "NT Live: Who's Afraid of Virginia Woolf?",
+      "date": "2027-04-02",
+      "time": "13:00",
+      "dateTime": "2027-04-02T13:00:00",
+      "runtimeMinutes": 220,
+      "endDateTime": "2027-04-02T16:40:00",
+      "format": "2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125169/seats"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "NT Live: Who's Afraid of Virginia Woolf?",
+      "date": "2027-04-07",
+      "time": "11:00",
+      "dateTime": "2027-04-07T11:00:00",
+      "runtimeMinutes": 220,
+      "endDateTime": "2027-04-07T14:40:00",
+      "format": "Sub Cinema, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125168/seats"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "The Rocky Horror Picture Show: Sing Along",
       "date": "2027-04-23",
@@ -16104,12 +15290,23 @@
       "endDateTime": "2027-05-21T22:10:00",
       "format": "sing-along",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628658/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "NT Live: Who's Afraid of Virginia Woolf?",
+      "date": "2027-06-06",
+      "time": "11:00",
+      "dateTime": "2027-06-06T11:00:00",
+      "runtimeMinutes": 220,
+      "endDateTime": "2027-06-06T14:40:00",
+      "format": "2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125167/seats"
     }
   ],
   "errors": [
     {
       "fetcher": "fetchCineworldO2Greenwich",
-      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2026-12-30?attr=&lang=en_GB"
+      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2026-12-31?attr=&lang=en_GB"
     },
     {
       "fetcher": "fetchVueWestfieldStratford",
