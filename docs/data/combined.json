@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:10:30.805Z",
+  "generatedAt": "2026-12-16T15:14:36.168Z",
   "showings": [
     {
       "cinema": "Prince Charles Cinema",
@@ -11,292 +11,6 @@
       "endDateTime": "2026-06-25T22:10:00",
       "format": "sing-along",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628659/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "I SEE BUILDINGS FALL LIKE LIGHTNING",
-      "date": "2026-12-15",
-      "time": "18:20",
-      "dateTime": "2026-12-15T18:20:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-15T20:09:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377820.TcsSection_1299"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "YOU CAN SEE EVERYTHING",
-      "date": "2026-12-15",
-      "time": "19:00",
-      "dateTime": "2026-12-15T19:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-15T21:54:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377846.TcsSection_936"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "BEHEMOTH!",
-      "date": "2026-12-15",
-      "time": "20:45",
-      "dateTime": "2026-12-15T20:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-15T22:52:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3377819.TcsSection_1299"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "08:00",
-      "dateTime": "2026-12-16T08:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-16T10:30:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122771/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "09:20",
-      "dateTime": "2026-12-16T09:20:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-16T11:50:00",
-      "format": "HOHSub, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124827/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-16",
-      "time": "10:10",
-      "dateTime": "2026-12-16T10:10:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-16T12:45:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124765/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "10:30",
-      "dateTime": "2026-12-16T10:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-16T13:00:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122786/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-16",
-      "time": "10:45",
-      "dateTime": "2026-12-16T10:45:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-16T12:34:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18614/show"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-16",
-      "time": "11:30",
-      "dateTime": "2026-12-16T11:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-16T14:24:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18615/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "11:40",
-      "dateTime": "2026-12-16T11:40:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-16T14:10:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122770/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-16",
-      "time": "11:45",
-      "dateTime": "2026-12-16T11:45:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-16T13:42:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124788/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-16",
-      "time": "11:50",
-      "dateTime": "2026-12-16T11:50:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-16T14:44:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124785/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "La Haine",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "dateTime": "2026-12-16T12:00:00",
-      "runtimeMinutes": 98,
-      "endDateTime": "2026-12-16T13:38:00",
-      "format": "4k",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628123/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-16",
-      "time": "12:20",
-      "dateTime": "2026-12-16T12:20:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-16T14:30:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628122/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "13:00",
-      "dateTime": "2026-12-16T13:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-16T15:30:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124653/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-16",
-      "time": "13:15",
-      "dateTime": "2026-12-16T13:15:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/minotaur"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Minotaur",
-      "date": "2026-12-16",
-      "time": "13:15",
-      "dateTime": "2026-12-16T13:15:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-16T15:37:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18616/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Fjord",
-      "date": "2026-12-16",
-      "time": "13:30",
-      "dateTime": "2026-12-16T13:30:00",
-      "runtimeMinutes": 146,
-      "endDateTime": "2026-12-16T15:56:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124787/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Naza",
-      "date": "2026-12-16",
-      "time": "13:30",
-      "dateTime": "2026-12-16T13:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/naza"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Minotaur",
-      "date": "2026-12-16",
-      "time": "13:50",
-      "dateTime": "2026-12-16T13:50:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-16T16:11:00",
-      "format": "Sub Cinema, 2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124792/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-16",
-      "time": "14:10",
-      "dateTime": "2026-12-16T14:10:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-16T17:04:00",
-      "format": "2D, Audio D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124828/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Further Mis-Adventures of Cliff Booth",
-      "date": "2026-12-16",
-      "time": "14:25",
-      "dateTime": "2026-12-16T14:25:00",
-      "runtimeMinutes": 141,
-      "endDateTime": "2026-12-16T16:46:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14943"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Die Hard [is a Christmas Movie]",
-      "date": "2026-12-16",
-      "time": "14:30",
-      "dateTime": "2026-12-16T14:30:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-16T16:41:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628124/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2026-12-16",
-      "time": "14:30",
-      "dateTime": "2026-12-16T14:30:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-16T16:23:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14937"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-16",
-      "time": "14:40",
-      "dateTime": "2026-12-16T14:40:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-16T16:30:00",
-      "format": "2D, Audio D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124790/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "14:40",
-      "dateTime": "2026-12-16T14:40:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-16T17:25:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14070"
     },
     {
       "cinema": "The Castle Cinema",
@@ -695,17 +409,6 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3884802"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Eyes Wide Shut",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "dateTime": "2026-12-16T20:30:00",
-      "runtimeMinutes": 159,
-      "endDateTime": "2026-12-16T23:09:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628128/"
-    },
-    {
       "cinema": "ICA Cinema",
       "film": "The Insect Woman",
       "date": "2026-12-16",
@@ -748,17 +451,6 @@
       "endDateTime": "2026-12-16T23:25:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14530"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "time": "20:45",
-      "dateTime": "2026-12-16T20:45:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-16T23:30:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14068"
     },
     {
       "cinema": "The Castle Cinema",
@@ -1201,6 +893,17 @@
       "bookingUrl": "https://thecastlecinema.com/bookings/18626/"
     },
     {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Muppet Christmas Carol",
+      "date": "2026-12-17",
+      "time": "17:45",
+      "dateTime": "2026-12-17T17:45:00",
+      "runtimeMinutes": 89,
+      "endDateTime": "2026-12-17T19:14:00",
+      "format": "sing-along",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628134/"
+    },
+    {
       "cinema": "Barbican Cinema",
       "film": "Minotaur",
       "date": "2026-12-17",
@@ -1441,17 +1144,6 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/magellan"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-17",
-      "time": "20:25",
-      "dateTime": "2026-12-17T20:25:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-17T22:35:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628130/"
     },
     {
       "cinema": "ICA Cinema",
@@ -3996,17 +3688,6 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-20",
-      "time": "20:05",
-      "dateTime": "2026-12-20T20:05:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-20T22:15:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628163/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
       "film": "The Muppet Christmas Carol",
       "date": "2026-12-20",
       "time": "20:45",
@@ -4163,10 +3844,10 @@
       "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-21",
-      "time": "12:35",
-      "dateTime": "2026-12-21T12:35:00",
+      "time": "12:45",
+      "dateTime": "2026-12-21T12:45:00",
       "runtimeMinutes": 151,
-      "endDateTime": "2026-12-21T15:06:00",
+      "endDateTime": "2026-12-21T15:16:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14380"
     },
@@ -4270,17 +3951,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124919/seats"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-21",
-      "time": "14:45",
-      "dateTime": "2026-12-21T14:45:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-21T16:55:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628183/"
-    },
-    {
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-21",
@@ -4372,12 +4042,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-21",
-      "time": "15:55",
-      "dateTime": "2026-12-21T15:55:00",
+      "time": "16:05",
+      "dateTime": "2026-12-21T16:05:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-21T18:40:00",
+      "endDateTime": "2026-12-21T18:50:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14387"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15176"
     },
     {
       "cinema": "Picturehouse Central",
@@ -4853,17 +4523,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122971/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-22",
-      "time": "12:20",
-      "dateTime": "2026-12-22T12:20:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-22T15:05:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14393"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "La Bola Negra",
       "date": "2026-12-22",
@@ -4876,12 +4535,23 @@
     },
     {
       "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-22",
+      "time": "12:35",
+      "dateTime": "2026-12-22T12:35:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-22T15:20:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15177"
+    },
+    {
+      "cinema": "Genesis Cinema",
       "film": "You Can See Everything",
       "date": "2026-12-22",
-      "time": "12:45",
-      "dateTime": "2026-12-22T12:45:00",
+      "time": "13:20",
+      "dateTime": "2026-12-22T13:20:00",
       "runtimeMinutes": 174,
-      "endDateTime": "2026-12-22T15:39:00",
+      "endDateTime": "2026-12-22T16:14:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14972"
     },
@@ -4919,17 +4589,6 @@
       "bookingUrl": "https://www.ica.art/films/the-big-heat"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-22",
-      "time": "14:25",
-      "dateTime": "2026-12-22T14:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-22T17:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14394"
-    },
-    {
       "cinema": "BFI Southbank",
       "film": "Carol",
       "date": "2026-12-22",
@@ -4950,6 +4609,17 @@
       "endDateTime": "2026-12-22T17:00:00",
       "format": "S1",
       "bookingUrl": "https://thecastlecinema.com/bookings/18506/"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-22",
+      "time": "14:35",
+      "dateTime": "2026-12-22T14:35:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-22T17:20:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15178"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -5118,17 +4788,6 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-22",
-      "time": "16:25",
-      "dateTime": "2026-12-22T16:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-22T19:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14396"
-    },
-    {
-      "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-22",
       "time": "16:50",
@@ -5137,6 +4796,17 @@
       "endDateTime": "2026-12-22T19:21:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14406"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-22",
+      "time": "17:05",
+      "dateTime": "2026-12-22T17:05:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-22T19:50:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15179"
     },
     {
       "cinema": "Barbican Cinema",
@@ -5235,7 +4905,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-22T20:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14398"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15181"
     },
     {
       "cinema": "The Castle Cinema",
@@ -5382,17 +5052,6 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-22",
-      "time": "20:00",
-      "dateTime": "2026-12-22T20:00:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-22T22:45:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14400"
-    },
-    {
-      "cinema": "Genesis Cinema",
       "film": "You Can See Everything",
       "date": "2026-12-22",
       "time": "20:15",
@@ -5423,6 +5082,17 @@
       "endDateTime": null,
       "format": "Cinema 1",
       "bookingUrl": "https://www.ica.art/films/simone-barbes-or-virtue"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "dateTime": "2026-12-22T20:30:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-22T23:15:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15180"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -5579,17 +5249,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122976/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-23",
-      "time": "12:20",
-      "dateTime": "2026-12-23T12:20:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-23T15:05:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14661"
-    },
-    {
       "cinema": "Prince Charles Cinema",
       "film": "Elf",
       "date": "2026-12-23",
@@ -5632,6 +5291,17 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/persona"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-23",
+      "time": "12:45",
+      "dateTime": "2026-12-23T12:45:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-23T15:30:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15185"
     },
     {
       "cinema": "Genesis Cinema",
@@ -5700,17 +5370,6 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14668"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-23",
-      "time": "14:25",
-      "dateTime": "2026-12-23T14:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-23T17:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14664"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Avengers: Doomsday",
       "date": "2026-12-23",
@@ -5742,6 +5401,17 @@
       "endDateTime": "2026-12-23T17:00:00",
       "format": "S1",
       "bookingUrl": "https://thecastlecinema.com/bookings/18510/"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-23",
+      "time": "14:35",
+      "dateTime": "2026-12-23T14:35:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-23T17:20:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15187"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -5832,17 +5502,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122849/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-23",
-      "time": "15:55",
-      "dateTime": "2026-12-23T15:55:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-23T18:40:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14662"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Fjord",
       "date": "2026-12-23",
@@ -5863,6 +5522,17 @@
       "endDateTime": null,
       "format": "Cinema 1",
       "bookingUrl": "https://www.ica.art/films/a-blonde-in-love"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-23",
+      "time": "16:05",
+      "dateTime": "2026-12-23T16:05:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-23T18:50:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15184"
     },
     {
       "cinema": "Picturehouse Central",
@@ -5972,7 +5642,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-23T20:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14665"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15186"
     },
     {
       "cinema": "The Castle Cinema",
@@ -6028,6 +5698,17 @@
       "endDateTime": "2026-12-23T21:05:00",
       "format": "AD",
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892202"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "Dune: Part Three",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "dateTime": "2026-12-23T18:30:00",
+      "runtimeMinutes": 150,
+      "endDateTime": "2026-12-23T21:00:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3851602"
     },
     {
       "cinema": "ICA Cinema",
@@ -6115,7 +5796,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-23T22:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14663"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15183"
     },
     {
       "cinema": "Picturehouse Central",
@@ -6148,7 +5829,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-23T22:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14670"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15182"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6349,17 +6030,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122861/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "13:00",
-      "dateTime": "2026-12-24T13:00:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-24T15:45:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14948"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "DUNE: PART 3",
       "date": "2026-12-24",
@@ -6369,6 +6039,17 @@
       "endDateTime": "2026-12-24T15:30:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281058.TcsSection_936"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-24",
+      "time": "13:05",
+      "dateTime": "2026-12-24T13:05:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-24T15:50:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15188"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6599,7 +6280,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-24T19:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15112"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15189"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6880,12 +6561,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-26",
-      "time": "14:00",
-      "dateTime": "2026-12-26T14:00:00",
+      "time": "14:05",
+      "dateTime": "2026-12-26T14:05:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-26T16:45:00",
+      "endDateTime": "2026-12-26T16:50:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14979"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15190"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6913,10 +6594,10 @@
       "cinema": "Genesis Cinema",
       "film": "The Cat In The Hat",
       "date": "2026-12-26",
-      "time": "14:20",
-      "dateTime": "2026-12-26T14:20:00",
+      "time": "14:30",
+      "dateTime": "2026-12-26T14:30:00",
       "runtimeMinutes": 113,
-      "endDateTime": "2026-12-26T16:13:00",
+      "endDateTime": "2026-12-26T16:23:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15005"
     },
@@ -6955,17 +6636,6 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "dateTime": "2026-12-26T17:00:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-26T19:45:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15009"
-    },
-    {
-      "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-26",
       "time": "17:10",
@@ -6985,6 +6655,17 @@
       "endDateTime": "2026-12-26T19:18:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628568/"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-26",
+      "time": "17:15",
+      "dateTime": "2026-12-26T17:15:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-26T20:00:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15193"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7017,7 +6698,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-26T22:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14978"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15191"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -7050,7 +6731,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-26T23:10:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14989"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15192"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7144,12 +6825,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-27",
-      "time": "12:30",
-      "dateTime": "2026-12-27T12:30:00",
+      "time": "12:35",
+      "dateTime": "2026-12-27T12:35:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-27T15:15:00",
+      "endDateTime": "2026-12-27T15:20:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15025"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15194"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7174,17 +6855,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628429/"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-27",
-      "time": "13:30",
-      "dateTime": "2026-12-27T13:30:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-27T16:15:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14995"
-    },
-    {
       "cinema": "Barbican Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-27",
@@ -7192,8 +6862,19 @@
       "dateTime": "2026-12-27T13:45:00",
       "runtimeMinutes": 150,
       "endDateTime": "2026-12-27T16:15:00",
-      "format": "AD",
+      "format": "CAP, AD",
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3852001"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-27",
+      "time": "13:45",
+      "dateTime": "2026-12-27T13:45:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-27T16:30:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15197"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -7221,10 +6902,10 @@
       "cinema": "Genesis Cinema",
       "film": "Jumanji: Open World",
       "date": "2026-12-27",
-      "time": "14:15",
-      "dateTime": "2026-12-27T14:15:00",
+      "time": "14:25",
+      "dateTime": "2026-12-27T14:25:00",
       "runtimeMinutes": 126,
-      "endDateTime": "2026-12-27T16:21:00",
+      "endDateTime": "2026-12-27T16:31:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14994"
     },
@@ -7298,10 +6979,10 @@
       "cinema": "Genesis Cinema",
       "film": "Jumanji: Open World",
       "date": "2026-12-27",
-      "time": "17:00",
-      "dateTime": "2026-12-27T17:00:00",
+      "time": "17:05",
+      "dateTime": "2026-12-27T17:05:00",
       "runtimeMinutes": 126,
-      "endDateTime": "2026-12-27T19:06:00",
+      "endDateTime": "2026-12-27T19:11:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14996"
     },
@@ -7309,12 +6990,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-27",
-      "time": "17:10",
-      "dateTime": "2026-12-27T17:10:00",
+      "time": "17:20",
+      "dateTime": "2026-12-27T17:20:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-27T19:55:00",
+      "endDateTime": "2026-12-27T20:05:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14990"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15195"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7424,7 +7105,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-27T22:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14997"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15196"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7493,17 +7174,6 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3885604"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-28",
-      "time": "12:25",
-      "dateTime": "2026-12-28T12:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-28T15:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15023"
-    },
-    {
       "cinema": "Prince Charles Cinema",
       "film": "Labyrinth - 40th Anniversary",
       "date": "2026-12-28",
@@ -7527,6 +7197,17 @@
     },
     {
       "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-28",
+      "time": "12:50",
+      "dateTime": "2026-12-28T12:50:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-28T15:35:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15202"
+    },
+    {
+      "cinema": "Genesis Cinema",
       "film": "Jumanji: Open World",
       "date": "2026-12-28",
       "time": "13:45",
@@ -7540,23 +7221,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-28",
-      "time": "14:00",
-      "dateTime": "2026-12-28T14:00:00",
+      "time": "14:10",
+      "dateTime": "2026-12-28T14:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-28T16:45:00",
+      "endDateTime": "2026-12-28T16:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15015"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2026-12-28",
-      "time": "14:20",
-      "dateTime": "2026-12-28T14:20:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-28T16:13:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15020"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15199"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -7568,6 +7238,17 @@
       "endDateTime": "2026-12-28T16:28:00",
       "format": "4k",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628443/"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "The Cat In The Hat",
+      "date": "2026-12-28",
+      "time": "14:30",
+      "dateTime": "2026-12-28T14:30:00",
+      "runtimeMinutes": 113,
+      "endDateTime": "2026-12-28T16:23:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15020"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -7603,17 +7284,6 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15017"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-28",
-      "time": "15:55",
-      "dateTime": "2026-12-28T15:55:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-28T18:40:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15010"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Taxi Driver",
       "date": "2026-12-28",
@@ -7637,6 +7307,17 @@
     },
     {
       "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-28",
+      "time": "16:10",
+      "dateTime": "2026-12-28T16:10:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-28T18:55:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15201"
+    },
+    {
+      "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-28",
       "time": "16:45",
@@ -7650,12 +7331,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-28",
-      "time": "17:00",
-      "dateTime": "2026-12-28T17:00:00",
+      "time": "17:15",
+      "dateTime": "2026-12-28T17:15:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-28T19:45:00",
+      "endDateTime": "2026-12-28T20:00:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15021"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15198"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7732,7 +7413,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-28T22:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15011"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15200"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7826,12 +7507,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-29",
-      "time": "12:30",
-      "dateTime": "2026-12-29T12:30:00",
+      "time": "12:40",
+      "dateTime": "2026-12-29T12:40:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-29T15:15:00",
+      "endDateTime": "2026-12-29T15:25:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15030"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15206"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7848,23 +7529,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-29",
-      "time": "13:40",
-      "dateTime": "2026-12-29T13:40:00",
+      "time": "13:45",
+      "dateTime": "2026-12-29T13:45:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-29T16:25:00",
+      "endDateTime": "2026-12-29T16:30:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15034"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Jumanji: Open World",
-      "date": "2026-12-29",
-      "time": "14:00",
-      "dateTime": "2026-12-29T14:00:00",
-      "runtimeMinutes": 126,
-      "endDateTime": "2026-12-29T16:06:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15032"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15205"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7876,6 +7546,17 @@
       "endDateTime": "2026-12-29T16:41:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15040"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Jumanji: Open World",
+      "date": "2026-12-29",
+      "time": "14:15",
+      "dateTime": "2026-12-29T14:15:00",
+      "runtimeMinutes": 126,
+      "endDateTime": "2026-12-29T16:21:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15032"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -7958,12 +7639,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-29",
-      "time": "17:00",
-      "dateTime": "2026-12-29T17:00:00",
+      "time": "17:10",
+      "dateTime": "2026-12-29T17:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-29T19:45:00",
+      "endDateTime": "2026-12-29T19:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15031"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15204"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8062,7 +7743,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-29T22:50:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15036"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15203"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8187,17 +7868,6 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-30",
-      "time": "12:25",
-      "dateTime": "2026-12-30T12:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-30T15:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15045"
-    },
-    {
-      "cinema": "Genesis Cinema",
       "film": "Jumanji: Open World",
       "date": "2026-12-30",
       "time": "12:40",
@@ -8206,6 +7876,17 @@
       "endDateTime": "2026-12-30T14:46:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15054"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-30",
+      "time": "12:50",
+      "dateTime": "2026-12-30T12:50:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-30T15:35:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15211"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8233,23 +7914,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-30",
-      "time": "14:00",
-      "dateTime": "2026-12-30T14:00:00",
+      "time": "14:10",
+      "dateTime": "2026-12-30T14:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-30T16:45:00",
+      "endDateTime": "2026-12-30T16:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15050"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2026-12-30",
-      "time": "14:20",
-      "dateTime": "2026-12-30T14:20:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-30T16:13:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15056"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15208"
     },
     {
       "cinema": "BFI Southbank",
@@ -8261,6 +7931,17 @@
       "endDateTime": "2026-12-30T16:37:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DEFA7EDEF-0DF0-497B-B57A-6E82C72CBF62%26from_cinemas%3Dtrue&from_cinemas=true"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "The Cat In The Hat",
+      "date": "2026-12-30",
+      "time": "14:30",
+      "dateTime": "2026-12-30T14:30:00",
+      "runtimeMinutes": 113,
+      "endDateTime": "2026-12-30T16:23:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15056"
     },
     {
       "cinema": "Rio Cinema",
@@ -8285,17 +7966,6 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15052"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-30",
-      "time": "15:55",
-      "dateTime": "2026-12-30T15:55:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-30T18:40:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15043"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "DUNE: PART 3",
       "date": "2026-12-30",
@@ -8305,6 +7975,17 @@
       "endDateTime": "2026-12-30T18:30:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471938.TcsSection_936"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-30",
+      "time": "16:10",
+      "dateTime": "2026-12-30T16:10:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-30T18:55:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15210"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8321,12 +8002,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-30",
-      "time": "17:00",
-      "dateTime": "2026-12-30T17:00:00",
+      "time": "17:10",
+      "dateTime": "2026-12-30T17:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2026-12-30T19:45:00",
+      "endDateTime": "2026-12-30T19:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15057"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15207"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8403,7 +8084,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-30T22:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15044"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15209"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8505,17 +8186,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628440/"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-31",
-      "time": "14:00",
-      "dateTime": "2026-12-31T14:00:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2026-12-31T16:45:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15059"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "DUNE: PART 3",
       "date": "2026-12-31",
@@ -8525,6 +8195,17 @@
       "endDateTime": "2026-12-31T16:30:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471949.TcsSection_936"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2026-12-31",
+      "time": "14:10",
+      "dateTime": "2026-12-31T14:10:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2026-12-31T16:55:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15213"
     },
     {
       "cinema": "Rio Cinema",
@@ -8645,7 +8326,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2026-12-31T20:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15058"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15212"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8759,17 +8440,6 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2027-01-01",
-      "time": "14:00",
-      "dateTime": "2027-01-01T14:00:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2027-01-01T15:53:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15075"
-    },
-    {
-      "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2027-01-01",
       "time": "14:05",
@@ -8789,6 +8459,17 @@
       "endDateTime": "2027-01-01T16:11:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15076"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "The Cat In The Hat",
+      "date": "2027-01-01",
+      "time": "14:10",
+      "dateTime": "2027-01-01T14:10:00",
+      "runtimeMinutes": 113,
+      "endDateTime": "2027-01-01T16:03:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15075"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8813,17 +8494,6 @@
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D07818BB4-C3AA-4F61-AE9B-DC3324BE91DF%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "14:30",
-      "dateTime": "2027-01-01T14:30:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2027-01-01T17:15:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15070"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "PAPER TIGER",
       "date": "2027-01-01",
@@ -8833,6 +8503,17 @@
       "endDateTime": "2027-01-01T16:24:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471991.TcsSection_1299"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-01",
+      "time": "14:40",
+      "dateTime": "2027-01-01T14:40:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2027-01-01T17:25:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15214"
     },
     {
       "cinema": "Rio Cinema",
@@ -8857,17 +8538,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629117/"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "16:45",
-      "dateTime": "2027-01-01T16:45:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2027-01-01T19:30:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15069"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Werwulf",
       "date": "2027-01-01",
@@ -8877,6 +8547,17 @@
       "endDateTime": "2027-01-01T18:50:00",
       "format": "35mm, 2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124179/seats"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-01",
+      "time": "16:50",
+      "dateTime": "2027-01-01T16:50:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2027-01-01T19:35:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15216"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9019,7 +8700,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-01T23:00:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15068"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15215"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9077,6 +8758,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628551/"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
+      "date": "2027-01-02",
+      "time": "12:10",
+      "dateTime": "2027-01-02T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
+    },
+    {
       "cinema": "BFI Southbank",
       "film": "Coward",
       "date": "2027-01-02",
@@ -9099,17 +8791,6 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628883/"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2027-01-02",
-      "time": "13:45",
-      "dateTime": "2027-01-02T13:45:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2027-01-02T15:38:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15093"
-    },
-    {
       "cinema": "ICA Cinema",
       "film": "My Undesirable Friends: Part I — Last Air in Moscow",
       "date": "2027-01-02",
@@ -9119,6 +8800,17 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/my-undesirable-friends-part-i-last-air-in-moscow"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "The Cat In The Hat",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "dateTime": "2027-01-02T14:00:00",
+      "runtimeMinutes": 113,
+      "endDateTime": "2027-01-02T15:53:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15093"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9154,17 +8846,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124437/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-02",
-      "time": "14:25",
-      "dateTime": "2027-01-02T14:25:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2027-01-02T17:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15091"
-    },
-    {
       "cinema": "Prince Charles Cinema",
       "film": "O Brother, Where Art Thou?",
       "date": "2027-01-02",
@@ -9185,6 +8866,17 @@
       "endDateTime": "2027-01-02T16:24:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472003.TcsSection_1299"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-02",
+      "time": "14:40",
+      "dateTime": "2027-01-02T14:40:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2027-01-02T17:25:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15219"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9223,12 +8915,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-02",
-      "time": "16:30",
-      "dateTime": "2027-01-02T16:30:00",
+      "time": "16:40",
+      "dateTime": "2027-01-02T16:40:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-02T19:15:00",
+      "endDateTime": "2027-01-02T19:25:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15085"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15218"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9360,7 +9052,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-02T22:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15084"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15217"
     },
     {
       "cinema": "Picturehouse Central",
@@ -9473,6 +9165,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628548/"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
+      "date": "2027-01-03",
+      "time": "12:10",
+      "dateTime": "2027-01-03T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
+    },
+    {
       "cinema": "BFI Southbank",
       "film": "Coward",
       "date": "2027-01-03",
@@ -9498,10 +9201,10 @@
       "cinema": "Genesis Cinema",
       "film": "The Cat In The Hat",
       "date": "2027-01-03",
-      "time": "13:30",
-      "dateTime": "2027-01-03T13:30:00",
+      "time": "13:45",
+      "dateTime": "2027-01-03T13:45:00",
       "runtimeMinutes": 113,
-      "endDateTime": "2027-01-03T15:23:00",
+      "endDateTime": "2027-01-03T15:38:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15101"
     },
@@ -9550,17 +9253,6 @@
       "bookingUrl": "https://www.ica.art/films/paper-tiger"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-03",
-      "time": "14:15",
-      "dateTime": "2027-01-03T14:15:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2027-01-03T17:00:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15096"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "COWARD",
       "date": "2027-01-03",
@@ -9570,6 +9262,17 @@
       "endDateTime": "2027-01-03T16:22:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472027.TcsSection_1299"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-03",
+      "time": "14:30",
+      "dateTime": "2027-01-03T14:30:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2027-01-03T17:15:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15220"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9641,12 +9344,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-03",
-      "time": "16:15",
-      "dateTime": "2027-01-03T16:15:00",
+      "time": "16:25",
+      "dateTime": "2027-01-03T16:25:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-03T19:00:00",
+      "endDateTime": "2027-01-03T19:10:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15100"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15222"
     },
     {
       "cinema": "Genesis Cinema",
@@ -9800,7 +9503,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-03T22:30:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15099"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15221"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -9916,10 +9619,10 @@
       "cinema": "Genesis Cinema",
       "film": "The Cat In The Hat",
       "date": "2027-01-04",
-      "time": "13:45",
-      "dateTime": "2027-01-04T13:45:00",
+      "time": "14:00",
+      "dateTime": "2027-01-04T14:00:00",
       "runtimeMinutes": 113,
-      "endDateTime": "2027-01-04T15:38:00",
+      "endDateTime": "2027-01-04T15:53:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15118"
     },
@@ -9971,12 +9674,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-04",
-      "time": "14:30",
-      "dateTime": "2027-01-04T14:30:00",
+      "time": "14:40",
+      "dateTime": "2027-01-04T14:40:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-04T17:15:00",
+      "endDateTime": "2027-01-04T17:25:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15113"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15225"
     },
     {
       "cinema": "Genesis Cinema",
@@ -10037,12 +9740,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-04",
-      "time": "16:30",
-      "dateTime": "2027-01-04T16:30:00",
+      "time": "16:40",
+      "dateTime": "2027-01-04T16:40:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-04T19:15:00",
+      "endDateTime": "2027-01-04T19:25:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15117"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15224"
     },
     {
       "cinema": "Genesis Cinema",
@@ -10185,7 +9888,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-04T22:45:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15116"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15223"
     },
     {
       "cinema": "Genesis Cinema",
@@ -10419,15 +10122,15 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15146"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
       "date": "2027-01-05",
-      "time": "17:00",
-      "dateTime": "2027-01-05T17:00:00",
-      "runtimeMinutes": 165,
-      "endDateTime": "2027-01-05T19:45:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15128"
+      "time": "16:45",
+      "dateTime": "2027-01-05T16:45:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
     },
     {
       "cinema": "Picturehouse Central",
@@ -10439,6 +10142,17 @@
       "endDateTime": "2027-01-05T19:10:00",
       "format": "35mm, 2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124448/seats"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-05",
+      "time": "17:10",
+      "dateTime": "2027-01-05T17:10:00",
+      "runtimeMinutes": 165,
+      "endDateTime": "2027-01-05T19:55:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15226"
     },
     {
       "cinema": "Genesis Cinema",
@@ -10603,7 +10317,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-05T23:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15131"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15227"
     },
     {
       "cinema": "Genesis Cinema",
@@ -10793,6 +10507,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15150"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
+      "date": "2027-01-06",
+      "time": "15:45",
+      "dateTime": "2027-01-06T15:45:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2027-01-06",
@@ -10807,12 +10532,12 @@
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-06",
-      "time": "17:00",
-      "dateTime": "2027-01-06T17:00:00",
+      "time": "17:10",
+      "dateTime": "2027-01-06T17:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-06T19:45:00",
+      "endDateTime": "2027-01-06T19:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15156"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15229"
     },
     {
       "cinema": "Picturehouse Central",
@@ -11010,7 +10735,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-06T23:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15157"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15228"
     },
     {
       "cinema": "Genesis Cinema",
@@ -11200,15 +10925,26 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15172"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
+      "date": "2027-01-07",
+      "time": "16:45",
+      "dateTime": "2027-01-07T16:45:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2027-01-07",
-      "time": "17:00",
-      "dateTime": "2027-01-07T17:00:00",
+      "time": "17:10",
+      "dateTime": "2027-01-07T17:10:00",
       "runtimeMinutes": 165,
-      "endDateTime": "2027-01-07T19:45:00",
+      "endDateTime": "2027-01-07T19:55:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15170"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15231"
     },
     {
       "cinema": "Genesis Cinema",
@@ -11340,7 +11076,7 @@
       "runtimeMinutes": 165,
       "endDateTime": "2027-01-07T23:15:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15171"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15230"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11440,6 +11176,17 @@
       "endDateTime": "2027-01-08T14:32:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628668/"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "The Best of All Worlds",
+      "date": "2027-01-08",
+      "time": "12:50",
+      "dateTime": "2027-01-08T12:50:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
     },
     {
       "cinema": "BFI Southbank",
@@ -13378,17 +13125,6 @@
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D6990B654-DB33-4579-BA2F-6857614E5E88%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Drop Dead Gorgeous",
-      "date": "2027-01-22",
-      "time": "18:00",
-      "dateTime": "2027-01-22T18:00:00",
-      "runtimeMinutes": 97,
-      "endDateTime": "2027-01-22T19:37:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628835/"
-    },
-    {
       "cinema": "BFI Southbank",
       "film": "The Big Boss",
       "date": "2027-01-22",
@@ -13400,15 +13136,15 @@
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DDF6C3AE3-AC45-40E4-A7FC-E1CCDEA18E61%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Terminator",
+      "cinema": "Rio Cinema",
+      "film": "THE DEBUT",
       "date": "2027-01-22",
-      "time": "18:15",
-      "dateTime": "2027-01-22T18:15:00",
-      "runtimeMinutes": 108,
-      "endDateTime": "2027-01-22T20:03:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628830/"
+      "time": "18:30",
+      "dateTime": "2027-01-22T18:30:00",
+      "runtimeMinutes": 105,
+      "endDateTime": "2027-01-22T20:15:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502703.TcsSection_936"
     },
     {
       "cinema": "Genesis Cinema",
@@ -13431,17 +13167,6 @@
       "endDateTime": "2027-01-22T22:40:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DBEAD6015-6DFE-4C5E-A181-9DC4AA3387BE%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The History of Concrete",
-      "date": "2027-01-22",
-      "time": "20:25",
-      "dateTime": "2027-01-22T20:25:00",
-      "runtimeMinutes": 101,
-      "endDateTime": "2027-01-22T22:06:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628836/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -13486,6 +13211,17 @@
       "endDateTime": "2027-01-23T16:40:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DDE5FE38A-2CEB-440C-9507-4BB8C2D57F89%26from_cinemas%3Dtrue&from_cinemas=true"
+    },
+    {
+      "cinema": "Rio Cinema",
+      "film": "THE DEBUT",
+      "date": "2027-01-23",
+      "time": "14:30",
+      "dateTime": "2027-01-23T14:30:00",
+      "runtimeMinutes": 105,
+      "endDateTime": "2027-01-23T16:15:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502705.TcsSection_1299"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -13618,6 +13354,17 @@
       "endDateTime": "2027-01-24T14:30:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D629B454F-AB85-4505-A82E-027F979599E7%26from_cinemas%3Dtrue&from_cinemas=true"
+    },
+    {
+      "cinema": "Rio Cinema",
+      "film": "THE DEBUT",
+      "date": "2027-01-24",
+      "time": "13:30",
+      "dateTime": "2027-01-24T13:30:00",
+      "runtimeMinutes": 105,
+      "endDateTime": "2027-01-24T15:15:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502717.TcsSection_1299"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -14039,6 +13786,17 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Lost Reels presents Richard III (1995) with Ian McKellen Live",
+      "date": "2027-01-27",
+      "time": "20:45",
+      "dateTime": "2027-01-27T20:45:00",
+      "runtimeMinutes": 104,
+      "endDateTime": "2027-01-27T22:29:00",
+      "format": "35mm intro",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629347/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Have a Gd Trip presents Fully Flared",
       "date": "2027-01-27",
       "time": "21:00",
@@ -14146,6 +13904,17 @@
       "endDateTime": null,
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D3E171214-3F64-4A2D-A79A-EB21689A7EB8%26from_cinemas%3Dtrue&from_cinemas=true"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Irish Film Festival 2027: New Irish Shorts - Programme 1",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "dateTime": "2027-01-28T18:30:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/irish-film-festival-new-irish-shorts-programme-1"
     },
     {
       "cinema": "The Castle Cinema",
@@ -14280,6 +14049,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14880"
     },
     {
+      "cinema": "Rio Cinema",
+      "film": "ELSINORE",
+      "date": "2027-01-29",
+      "time": "18:20",
+      "dateTime": "2027-01-29T18:20:00",
+      "runtimeMinutes": 104,
+      "endDateTime": "2027-01-29T20:04:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502719.TcsSection_936"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "The Rocky Horror Picture Show: Sing Along",
       "date": "2027-01-29",
@@ -14379,6 +14159,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628900/"
     },
     {
+      "cinema": "Rio Cinema",
+      "film": "ELSINORE",
+      "date": "2027-01-30",
+      "time": "18:00",
+      "dateTime": "2027-01-30T18:00:00",
+      "runtimeMinutes": 104,
+      "endDateTime": "2027-01-30T19:44:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502725.TcsSection_936"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Yi Yi",
       "date": "2027-01-30",
@@ -14467,6 +14258,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629329/"
     },
     {
+      "cinema": "Rio Cinema",
+      "film": "ELSINORE",
+      "date": "2027-01-31",
+      "time": "14:30",
+      "dateTime": "2027-01-31T14:30:00",
+      "runtimeMinutes": 104,
+      "endDateTime": "2027-01-31T16:14:00",
+      "format": null,
+      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3502730.TcsSection_936"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Begotten • 4K Resoration",
       "date": "2027-01-31",
@@ -14498,6 +14300,17 @@
       "endDateTime": "2027-01-31T20:05:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628916/"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Irish Film Festival 2027: New Irish Shorts - Programme 2",
+      "date": "2027-01-31",
+      "time": "18:00",
+      "dateTime": "2027-01-31T18:00:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/irish-film-festival-2027-new-irish-shorts-programme-2"
     },
     {
       "cinema": "BFI Southbank",
@@ -17556,6 +17369,28 @@
       "endDateTime": "2027-03-18T22:40:00",
       "format": "2D, Screen Art",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125171/seats"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Terminator",
+      "date": "2027-03-19",
+      "time": "18:00",
+      "dateTime": "2027-03-19T18:00:00",
+      "runtimeMinutes": 108,
+      "endDateTime": "2027-03-19T19:48:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629349/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Terminator 2 : Judgment Day",
+      "date": "2027-03-19",
+      "time": "20:30",
+      "dateTime": "2027-03-19T20:30:00",
+      "runtimeMinutes": 137,
+      "endDateTime": "2027-03-19T22:47:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629350/"
     },
     {
       "cinema": "Prince Charles Cinema",
