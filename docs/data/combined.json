@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:27:25.134Z",
+  "generatedAt": "2026-12-19T09:58:10.077Z",
   "showings": [
     {
       "cinema": "Prince Charles Cinema",
@@ -11,809 +11,6 @@
       "endDateTime": "2026-06-25T22:10:00",
       "format": "sing-along",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628659/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "10:30",
-      "dateTime": "2026-12-18T10:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T13:00:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124654/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "10:45",
-      "dateTime": "2026-12-18T10:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T13:15:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18493/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-18",
-      "time": "11:00",
-      "dateTime": "2026-12-18T11:00:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-18T12:57:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124858/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Silver Screenings: White Christmas [1954]",
-      "date": "2026-12-18",
-      "time": "11:00",
-      "dateTime": "2026-12-18T11:00:00",
-      "runtimeMinutes": 119,
-      "endDateTime": "2026-12-18T12:59:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18214/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-18",
-      "time": "11:30",
-      "dateTime": "2026-12-18T11:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-18T14:05:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125196/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "12:00",
-      "dateTime": "2026-12-18T12:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T14:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122803/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-18",
-      "time": "12:00",
-      "dateTime": "2026-12-18T12:00:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-18T14:11:00",
-      "format": "2D, reDiscover",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124860/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "My Wife Cries",
-      "date": "2026-12-18",
-      "time": "12:10",
-      "dateTime": "2026-12-18T12:10:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-my-wife-cries"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Mirage",
-      "date": "2026-12-18",
-      "time": "12:10",
-      "dateTime": "2026-12-18T12:10:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-mirage"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Home Alone",
-      "date": "2026-12-18",
-      "time": "12:15",
-      "dateTime": "2026-12-18T12:15:00",
-      "runtimeMinutes": 103,
-      "endDateTime": "2026-12-18T13:58:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628149/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "12:15",
-      "dateTime": "2026-12-18T12:15:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-18T15:09:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124851/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "12:20",
-      "dateTime": "2026-12-18T12:20:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T14:50:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122957/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "12:30",
-      "dateTime": "2026-12-18T12:30:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T15:01:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13647"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Nightmare Before Christmas",
-      "date": "2026-12-18",
-      "time": "12:35",
-      "dateTime": "2026-12-18T12:35:00",
-      "runtimeMinutes": 73,
-      "endDateTime": "2026-12-18T13:48:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628148/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "13:00",
-      "dateTime": "2026-12-18T13:00:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T15:31:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14066"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "13:45",
-      "dateTime": "2026-12-18T13:45:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T16:16:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14956"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "13:55",
-      "dateTime": "2026-12-18T13:55:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T16:26:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13651"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T16:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124853/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-18T15:50:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892401"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Recherche Médée",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Angel",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/angel"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T16:31:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14957"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "dateTime": "2026-12-18T14:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T16:30:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18490/show"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-18",
-      "time": "14:15",
-      "dateTime": "2026-12-18T14:15:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-18T16:04:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18636/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "14:30",
-      "dateTime": "2026-12-18T14:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T17:00:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122802/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "14:35",
-      "dateTime": "2026-12-18T14:35:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T17:05:00",
-      "format": "CAP, AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3893001"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-18",
-      "time": "14:45",
-      "dateTime": "2026-12-18T14:45:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-18T16:14:00",
-      "format": "sing-along",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628147/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wildwood",
-      "date": "2026-12-18",
-      "time": "15:00",
-      "dateTime": "2026-12-18T15:00:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-18T17:11:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124859/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-18",
-      "time": "15:15",
-      "dateTime": "2026-12-18T15:15:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-18T17:50:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124855/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "15:40",
-      "dateTime": "2026-12-18T15:40:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T18:10:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122958/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "15:50",
-      "dateTime": "2026-12-18T15:50:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T18:20:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122801/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Magellan",
-      "date": "2026-12-18",
-      "time": "16:00",
-      "dateTime": "2026-12-18T16:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/magellan"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "My Night at Maud's",
-      "date": "2026-12-18",
-      "time": "16:00",
-      "dateTime": "2026-12-18T16:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/my-night-at-maud-s"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "16:05",
-      "dateTime": "2026-12-18T16:05:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T18:36:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14062"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "16:15",
-      "dateTime": "2026-12-18T16:15:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-18T19:09:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124850/seats"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "HEXED",
-      "date": "2026-12-18",
-      "time": "16:15",
-      "dateTime": "2026-12-18T16:15:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-18T18:04:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3217857.TcsSection_936"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-18",
-      "time": "16:30",
-      "dateTime": "2026-12-18T16:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-18T19:05:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3893002"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "16:35",
-      "dateTime": "2026-12-18T16:35:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T19:06:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13646"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "17:15",
-      "dateTime": "2026-12-18T17:15:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T19:46:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14065"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "17:20",
-      "dateTime": "2026-12-18T17:20:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T19:51:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13654"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "17:25",
-      "dateTime": "2026-12-18T17:25:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T19:56:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14063"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-18",
-      "time": "17:30",
-      "dateTime": "2026-12-18T17:30:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-18T19:27:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124856/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "17:45",
-      "dateTime": "2026-12-18T17:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T20:15:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3893201"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "17:45",
-      "dateTime": "2026-12-18T17:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T20:15:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18491/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "dateTime": "2026-12-18T18:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T20:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124854/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "dateTime": "2026-12-18T18:00:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-18T19:50:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3891801"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "The Holiday",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "dateTime": "2026-12-18T18:00:00",
-      "runtimeMinutes": 136,
-      "endDateTime": "2026-12-18T20:16:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18637/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "I SEE BUILDINGS FALL LIKE LIGHTNING",
-      "date": "2026-12-18",
-      "time": "18:20",
-      "dateTime": "2026-12-18T18:20:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-18T20:09:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471834.TcsSection_1299"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "18:30",
-      "dateTime": "2026-12-18T18:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T21:00:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122800/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Party Girl",
-      "date": "2026-12-18",
-      "time": "18:30",
-      "dateTime": "2026-12-18T18:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/party-girl"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "18:45",
-      "dateTime": "2026-12-18T18:45:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-18T21:39:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124852/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "dateTime": "2026-12-18T19:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T21:30:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122959/seats"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "dateTime": "2026-12-18T19:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 2",
-      "bookingUrl": "https://www.ica.art/films/you-can-see-everything"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "dateTime": "2026-12-18T19:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T22:00:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122799/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "dateTime": "2026-12-18T19:30:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T22:01:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14061"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "DUNE: PART 3",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "dateTime": "2026-12-18T19:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T22:00:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281036.TcsSection_936"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "19:45",
-      "dateTime": "2026-12-18T19:45:00",
-      "runtimeMinutes": 175,
-      "endDateTime": "2026-12-18T22:40:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3895001"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "dateTime": "2026-12-18T20:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T22:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122805/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "20:10",
-      "dateTime": "2026-12-18T20:10:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T22:41:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13644"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "20:15",
-      "dateTime": "2026-12-18T20:15:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T22:45:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124655/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "dateTime": "2026-12-18T20:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T23:00:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3850801"
-    },
-    {
-      "cinema": "ICA Cinema",
-      "film": "Nomad",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "dateTime": "2026-12-18T20:30:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "Cinema 1",
-      "bookingUrl": "https://www.ica.art/films/nomad"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Carol",
-      "date": "2026-12-18",
-      "time": "20:40",
-      "dateTime": "2026-12-18T20:40:00",
-      "runtimeMinutes": 118,
-      "endDateTime": "2026-12-18T22:38:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D7A953638-AE85-43E6-AF82-AB266B13F72A%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "20:40",
-      "dateTime": "2026-12-18T20:40:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T23:11:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13652"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "MINOTAUR",
-      "date": "2026-12-18",
-      "time": "20:40",
-      "dateTime": "2026-12-18T20:40:00",
-      "runtimeMinutes": 142,
-      "endDateTime": "2026-12-18T23:02:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3380582.TcsSection_1299"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Behemoth!",
-      "date": "2026-12-18",
-      "time": "20:45",
-      "dateTime": "2026-12-18T20:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-18T22:52:00",
-      "format": "CAP, AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892204"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-18",
-      "time": "20:45",
-      "dateTime": "2026-12-18T20:45:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T23:16:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=13805"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-18",
-      "time": "20:45",
-      "dateTime": "2026-12-18T20:45:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-18T23:39:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18638/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "20:55",
-      "dateTime": "2026-12-18T20:55:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-18T23:26:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14064"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-18",
-      "time": "21:00",
-      "dateTime": "2026-12-18T21:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-18T23:30:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18492/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-19",
-      "time": "09:00",
-      "dateTime": "2026-12-19T09:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-19T11:30:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122963/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wildwood",
-      "date": "2026-12-19",
-      "time": "09:00",
-      "dateTime": "2026-12-19T09:00:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-19T11:11:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124871/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-19",
-      "time": "09:45",
-      "dateTime": "2026-12-19T09:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-19T12:15:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124873/seats"
     },
     {
       "cinema": "Rio Cinema",
@@ -1124,6 +321,17 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3850403"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "Two-Lane Blacktop",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "dateTime": "2026-12-19T14:00:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 1",
+      "bookingUrl": "https://www.ica.art/films/stevenin-two-lane-blacktop"
+    },
+    {
       "cinema": "Picturehouse Central",
       "film": "You Can See Everything",
       "date": "2026-12-19",
@@ -1144,17 +352,6 @@
       "endDateTime": "2026-12-19T17:00:00",
       "format": "2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122810/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-19",
-      "time": "14:45",
-      "dateTime": "2026-12-19T14:45:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-19T16:14:00",
-      "format": "sing-along",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628154/"
     },
     {
       "cinema": "Barbican Cinema",
@@ -1221,6 +418,17 @@
       "endDateTime": "2026-12-19T18:26:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14355"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Mischka",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "dateTime": "2026-12-19T16:00:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 1",
+      "bookingUrl": "https://www.ica.art/films/stevenin-mischka"
     },
     {
       "cinema": "The Castle Cinema",
@@ -1399,6 +607,17 @@
       "bookingUrl": "https://www.ica.art/films/tycoon"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "Mother Joan of the Angels",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "dateTime": "2026-12-19T18:30:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 1",
+      "bookingUrl": "https://www.ica.art/films/mother-joan-of-the-angels"
+    },
+    {
       "cinema": "Rio Cinema",
       "film": "I SEE BUILDINGS FALL LIKE LIGHTNING",
       "date": "2026-12-19",
@@ -1496,17 +715,6 @@
       "endDateTime": "2026-12-19T22:45:00",
       "format": "2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122807/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Love Actually",
-      "date": "2026-12-19",
-      "time": "20:20",
-      "dateTime": "2026-12-19T20:20:00",
-      "runtimeMinutes": 135,
-      "endDateTime": "2026-12-19T22:35:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628157/"
     },
     {
       "cinema": "Barbican Cinema",
@@ -2785,17 +1993,6 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892801"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-21",
-      "time": "17:45",
-      "dateTime": "2026-12-21T17:45:00",
-      "runtimeMinutes": 89,
-      "endDateTime": "2026-12-21T19:14:00",
-      "format": "sing-along",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628168/"
-    },
-    {
       "cinema": "The Castle Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-21",
@@ -2827,17 +2024,6 @@
       "endDateTime": "2026-12-21T20:12:00",
       "format": "S2",
       "bookingUrl": "https://thecastlecinema.com/bookings/18646/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-21",
-      "time": "18:05",
-      "dateTime": "2026-12-21T18:05:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-21T20:15:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628182/"
     },
     {
       "cinema": "Genesis Cinema",
@@ -3721,14 +2907,14 @@
     },
     {
       "cinema": "Genesis Cinema",
-      "film": "I See Buildings Fall Like Lightning",
+      "film": "Avengers: Doomsday",
       "date": "2026-12-22",
       "time": "20:30",
       "dateTime": "2026-12-22T20:30:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-22T22:20:00",
+      "runtimeMinutes": 151,
+      "endDateTime": "2026-12-22T23:01:00",
       "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15235"
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15261"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -4237,17 +3423,6 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14667"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-23",
-      "time": "17:35",
-      "dateTime": "2026-12-23T17:35:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-23T19:45:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628178/"
-    },
-    {
       "cinema": "The Castle Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-23",
@@ -4326,17 +3501,6 @@
     },
     {
       "cinema": "Barbican Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-23",
-      "time": "18:30",
-      "dateTime": "2026-12-23T18:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-23T21:05:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892202"
-    },
-    {
-      "cinema": "Barbican Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-23",
       "time": "18:30",
@@ -4345,6 +3509,17 @@
       "endDateTime": "2026-12-23T21:00:00",
       "format": "AD",
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3851602"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "dateTime": "2026-12-23T18:30:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-23T21:05:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3892202"
     },
     {
       "cinema": "ICA Cinema",
@@ -5502,6 +4677,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15197"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-27",
+      "time": "13:50",
+      "dateTime": "2026-12-27T13:50:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-27T16:25:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896802"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-27",
@@ -5568,6 +4754,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628428/"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-27",
+      "time": "15:45",
+      "dateTime": "2026-12-27T15:45:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-27T18:40:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897601"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-27",
@@ -5610,6 +4807,17 @@
       "endDateTime": "2026-12-27T18:45:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15000"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "dateTime": "2026-12-27T17:00:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-27T19:35:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896403"
     },
     {
       "cinema": "Genesis Cinema",
@@ -5678,6 +4886,17 @@
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D59A2B11E-4CBD-4C1A-895E-6ED3F446F39D%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-27",
+      "time": "19:10",
+      "dateTime": "2026-12-27T19:10:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-27T22:05:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897801"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "The Godfather : Part II",
       "date": "2026-12-27",
@@ -5731,6 +4950,17 @@
       "endDateTime": "2026-12-27T22:31:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15196"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-27",
+      "time": "20:10",
+      "dateTime": "2026-12-27T20:10:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-27T22:45:00",
+      "format": "CAP, AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896602"
     },
     {
       "cinema": "Genesis Cinema",
@@ -5909,6 +5139,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15017"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-28",
+      "time": "15:45",
+      "dateTime": "2026-12-28T15:45:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-28T18:40:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896202"
+    },
+    {
       "cinema": "Picturehouse Central",
       "film": "Taxi Driver",
       "date": "2026-12-28",
@@ -5951,6 +5192,17 @@
       "endDateTime": "2026-12-28T19:16:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15012"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "dateTime": "2026-12-28T17:00:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-28T19:35:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896801"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6030,6 +5282,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15018"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-28",
+      "time": "19:10",
+      "dateTime": "2026-12-28T19:10:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-28T22:05:00",
+      "format": "CAP, AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3898201"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-28",
@@ -6050,6 +5313,17 @@
       "endDateTime": "2026-12-28T22:36:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15013"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-28",
+      "time": "20:10",
+      "dateTime": "2026-12-28T20:10:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-28T22:45:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897001"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -6360,6 +5634,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15029"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-29",
+      "time": "19:55",
+      "dateTime": "2026-12-29T19:55:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-29T22:50:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3898401"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Avengers: Doomsday",
       "date": "2026-12-29",
@@ -6369,6 +5654,17 @@
       "endDateTime": "2026-12-29T22:36:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15203"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-29",
+      "time": "20:10",
+      "dateTime": "2026-12-29T20:10:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-29T22:45:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897201"
     },
     {
       "cinema": "Genesis Cinema",
@@ -6712,6 +6008,17 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15209"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-30",
+      "time": "19:55",
+      "dateTime": "2026-12-30T19:55:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-30T22:50:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896002"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "Dune: Part Three",
       "date": "2026-12-30",
@@ -6721,6 +6028,17 @@
       "endDateTime": "2026-12-30T22:36:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15048"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-30",
+      "time": "20:10",
+      "dateTime": "2026-12-30T20:10:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-30T22:45:00",
+      "format": "CAP, AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896402"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -6809,6 +6127,17 @@
       "endDateTime": "2026-12-31T15:05:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628440/"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-31",
+      "time": "13:35",
+      "dateTime": "2026-12-31T13:35:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-31T16:30:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3898001"
     },
     {
       "cinema": "Rio Cinema",
@@ -6921,6 +6250,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628441/"
     },
     {
+      "cinema": "Barbican Cinema",
+      "film": "You Can See Everything",
+      "date": "2026-12-31",
+      "time": "16:50",
+      "dateTime": "2026-12-31T16:50:00",
+      "runtimeMinutes": 175,
+      "endDateTime": "2026-12-31T19:45:00",
+      "format": "CAP, AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897402"
+    },
+    {
       "cinema": "Genesis Cinema",
       "film": "You Can See Everything",
       "date": "2026-12-31",
@@ -6941,6 +6281,17 @@
       "endDateTime": "2026-12-31T19:24:00",
       "format": null,
       "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472103.TcsSection_1299"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "La Bola Negra",
+      "date": "2026-12-31",
+      "time": "17:05",
+      "dateTime": "2026-12-31T17:05:00",
+      "runtimeMinutes": 155,
+      "endDateTime": "2026-12-31T19:40:00",
+      "format": "AD",
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897401"
     },
     {
       "cinema": "Genesis Cinema",
@@ -7043,7 +6394,7 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "The Fall - 20th Anniversary",
+      "film": "The Fall",
       "date": "2027-01-01",
       "time": "13:45",
       "dateTime": "2027-01-01T13:45:00",
@@ -11156,6 +10507,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628712/"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-15",
+      "time": "16:30",
+      "dateTime": "2027-01-15T16:30:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Akira",
       "date": "2027-01-15",
@@ -11231,6 +10593,17 @@
       "endDateTime": "2027-01-16T13:27:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628716/"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-16",
+      "time": "12:10",
+      "dateTime": "2027-01-16T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11341,6 +10714,17 @@
       "endDateTime": "2027-01-17T13:44:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DD453E101-C6AD-4C17-977B-E87DB6B110DC%26from_cinemas%3Dtrue&from_cinemas=true"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-17",
+      "time": "12:10",
+      "dateTime": "2027-01-17T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11541,6 +10925,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628793/"
     },
     {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-19",
+      "time": "12:10",
+      "dateTime": "2027-01-19T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Out of Sight",
       "date": "2027-01-19",
@@ -11618,6 +11013,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628736/"
     },
     {
+      "cinema": "Genesis Cinema",
+      "film": "7 to 10 - Screening and Panel Discussion with The Survivors Trust on Gender-Based Violence",
+      "date": "2027-01-19",
+      "time": "18:30",
+      "dateTime": "2027-01-19T18:30:00",
+      "runtimeMinutes": 35,
+      "endDateTime": "2027-01-19T19:05:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15262"
+    },
+    {
       "cinema": "Picturehouse Central",
       "film": "Artificial",
       "date": "2027-01-19",
@@ -11693,6 +11099,17 @@
       "endDateTime": "2027-01-20T14:01:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628748/"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-20",
+      "time": "12:10",
+      "dateTime": "2027-01-20T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11781,6 +11198,17 @@
       "endDateTime": "2027-01-21T13:54:00",
       "format": "4k",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629095/"
+    },
+    {
+      "cinema": "ICA Cinema",
+      "film": "Dreaming Of Lions",
+      "date": "2027-01-21",
+      "time": "12:10",
+      "dateTime": "2027-01-21T12:10:00",
+      "runtimeMinutes": null,
+      "endDateTime": null,
+      "format": "Cinema 2",
+      "bookingUrl": "https://www.ica.art/films/dreaming-of-lions"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11905,14 +11333,14 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "You Can See Everything",
+      "film": "The Cook, the Thief, His Wife & Her Lover",
       "date": "2027-01-22",
-      "time": "14:30",
-      "dateTime": "2027-01-22T14:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2027-01-22T17:24:00",
+      "time": "14:40",
+      "dateTime": "2027-01-22T14:40:00",
+      "runtimeMinutes": 124,
+      "endDateTime": "2027-01-22T16:44:00",
       "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628831/"
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629368/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -11948,17 +11376,6 @@
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DDF6C3AE3-AC45-40E4-A7FC-E1CCDEA18E61%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Terminator",
-      "date": "2027-01-22",
-      "time": "18:15",
-      "dateTime": "2027-01-22T18:15:00",
-      "runtimeMinutes": 108,
-      "endDateTime": "2027-01-22T20:03:00",
-      "format": "35mm unreserved",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629351/"
-    },
-    {
       "cinema": "Rio Cinema",
       "film": "THE DEBUT",
       "date": "2027-01-22",
@@ -11990,17 +11407,6 @@
       "endDateTime": "2027-01-22T22:40:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DBEAD6015-6DFE-4C5E-A181-9DC4AA3387BE%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Terminator 2 : Judgment Day",
-      "date": "2027-01-22",
-      "time": "20:45",
-      "dateTime": "2027-01-22T20:45:00",
-      "runtimeMinutes": 137,
-      "endDateTime": "2027-01-22T23:02:00",
-      "format": "4k unreserved",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629365/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -12628,17 +12034,6 @@
       "endDateTime": "2027-01-27T22:40:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3DDC0AFFC4-2991-4CB4-BE4E-4870EAD6EF9C%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Lost Reels presents Richard III (1995) with Ian McKellen Live",
-      "date": "2027-01-27",
-      "time": "20:45",
-      "dateTime": "2027-01-27T20:45:00",
-      "runtimeMinutes": 104,
-      "endDateTime": "2027-01-27T22:29:00",
-      "format": "35mm intro",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629347/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -13576,6 +12971,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629005/"
     },
     {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-05",
+      "time": "14:00",
+      "dateTime": "2027-02-05T14:00:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-05T15:11:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125223/seats"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Interstellar",
       "date": "2027-02-05",
@@ -13596,6 +13002,17 @@
       "endDateTime": "2027-02-05T17:22:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629332/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-05",
+      "time": "16:00",
+      "dateTime": "2027-02-05T16:00:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-05T17:11:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125222/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -13675,6 +13092,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629019/"
     },
     {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-06",
+      "time": "14:00",
+      "dateTime": "2027-02-06T14:00:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-06T15:11:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125225/seats"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "The Odyssey",
       "date": "2027-02-06",
@@ -13706,6 +13134,17 @@
       "endDateTime": "2027-02-06T16:53:00",
       "format": "live-score",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629009/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-06",
+      "time": "16:00",
+      "dateTime": "2027-02-06T16:00:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-06T17:11:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125224/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -13774,6 +13213,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628954/"
     },
     {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-07",
+      "time": "11:30",
+      "dateTime": "2027-02-07T11:30:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-07T12:41:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125226/seats"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Labyrinth - 40th Anniversary",
       "date": "2027-02-07",
@@ -13814,7 +13264,7 @@
       "dateTime": "2027-02-07T14:40:00",
       "runtimeMinutes": 106,
       "endDateTime": "2027-02-07T16:26:00",
-      "format": "sub",
+      "format": "4k sub",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629012/"
     },
     {
@@ -13849,6 +13299,17 @@
       "endDateTime": "2027-02-07T19:37:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629333/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "Cameron Winter at Carnegie Hall",
+      "date": "2027-02-07",
+      "time": "18:00",
+      "dateTime": "2027-02-07T18:00:00",
+      "runtimeMinutes": 71,
+      "endDateTime": "2027-02-07T19:11:00",
+      "format": "35mm, 2D, Screen Art",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125227/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -15887,7 +15348,7 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "The Fall - 20th Anniversary",
+      "film": "The Fall",
       "date": "2027-03-01",
       "time": "18:00",
       "dateTime": "2027-03-01T18:00:00",
@@ -16173,6 +15634,94 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Salo, Or The 120 Days of Sodom",
+      "date": "2027-03-05",
+      "time": "12:45",
+      "dateTime": "2027-03-05T12:45:00",
+      "runtimeMinutes": 117,
+      "endDateTime": "2027-03-05T14:42:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629375/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Red Shoes",
+      "date": "2027-03-05",
+      "time": "13:00",
+      "dateTime": "2027-03-05T13:00:00",
+      "runtimeMinutes": 135,
+      "endDateTime": "2027-03-05T15:15:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629378/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "In The Mood For Love",
+      "date": "2027-03-05",
+      "time": "15:30",
+      "dateTime": "2027-03-05T15:30:00",
+      "runtimeMinutes": 98,
+      "endDateTime": "2027-03-05T17:08:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629374/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Lady Bird",
+      "date": "2027-03-05",
+      "time": "16:00",
+      "dateTime": "2027-03-05T16:00:00",
+      "runtimeMinutes": 94,
+      "endDateTime": "2027-03-05T17:34:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629377/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Rebels of the Neon God",
+      "date": "2027-03-05",
+      "time": "18:00",
+      "dateTime": "2027-03-05T18:00:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-05T19:46:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629370/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Phantom of the Paradise",
+      "date": "2027-03-05",
+      "time": "18:20",
+      "dateTime": "2027-03-05T18:20:00",
+      "runtimeMinutes": 87,
+      "endDateTime": "2027-03-05T19:47:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629376/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Your Name [Kimi no Na wa.]",
+      "date": "2027-03-05",
+      "time": "20:30",
+      "dateTime": "2027-03-05T20:30:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-05T22:16:00",
+      "format": "4k sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629366/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Excalibur",
+      "date": "2027-03-06",
+      "time": "11:45",
+      "dateTime": "2027-03-06T11:45:00",
+      "runtimeMinutes": 141,
+      "endDateTime": "2027-03-06T14:06:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629380/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Jurassic Park",
       "date": "2027-03-06",
       "time": "12:00",
@@ -16181,6 +15730,39 @@
       "endDateTime": "2027-03-06T14:07:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629361/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Blue Velvet",
+      "date": "2027-03-06",
+      "time": "14:50",
+      "dateTime": "2027-03-06T14:50:00",
+      "runtimeMinutes": 121,
+      "endDateTime": "2027-03-06T16:51:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629381/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "When Harry Met Sally",
+      "date": "2027-03-06",
+      "time": "18:00",
+      "dateTime": "2027-03-06T18:00:00",
+      "runtimeMinutes": 95,
+      "endDateTime": "2027-03-06T19:35:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629383/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Kingdom of Heaven: Director's Cut",
+      "date": "2027-03-06",
+      "time": "19:50",
+      "dateTime": "2027-03-06T19:50:00",
+      "runtimeMinutes": 190,
+      "endDateTime": "2027-03-06T23:00:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629382/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -16195,6 +15777,226 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Your Name [Kimi no Na wa.]",
+      "date": "2027-03-07",
+      "time": "11:45",
+      "dateTime": "2027-03-07T11:45:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-07T13:31:00",
+      "format": "4k sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629384/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Treasure Planet",
+      "date": "2027-03-07",
+      "time": "12:10",
+      "dateTime": "2027-03-07T12:10:00",
+      "runtimeMinutes": 95,
+      "endDateTime": "2027-03-07T13:45:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629391/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Odyssey",
+      "date": "2027-03-07",
+      "time": "14:15",
+      "dateTime": "2027-03-07T14:15:00",
+      "runtimeMinutes": 173,
+      "endDateTime": "2027-03-07T17:08:00",
+      "format": "70mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629387/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Rebels of the Neon God",
+      "date": "2027-03-07",
+      "time": "15:00",
+      "dateTime": "2027-03-07T15:00:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-07T16:46:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629371/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Pride and Prejudice",
+      "date": "2027-03-07",
+      "time": "17:35",
+      "dateTime": "2027-03-07T17:35:00",
+      "runtimeMinutes": 128,
+      "endDateTime": "2027-03-07T19:43:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629392/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Fallen Angels",
+      "date": "2027-03-07",
+      "time": "17:55",
+      "dateTime": "2027-03-07T17:55:00",
+      "runtimeMinutes": 99,
+      "endDateTime": "2027-03-07T19:34:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629388/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "La La Land",
+      "date": "2027-03-07",
+      "time": "20:20",
+      "dateTime": "2027-03-07T20:20:00",
+      "runtimeMinutes": 128,
+      "endDateTime": "2027-03-07T22:28:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629389/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Twilight",
+      "date": "2027-03-08",
+      "time": "12:30",
+      "dateTime": "2027-03-08T12:30:00",
+      "runtimeMinutes": 122,
+      "endDateTime": "2027-03-08T14:32:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629396/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Orlando",
+      "date": "2027-03-08",
+      "time": "12:45",
+      "dateTime": "2027-03-08T12:45:00",
+      "runtimeMinutes": 94,
+      "endDateTime": "2027-03-08T14:19:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629397/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Your Name [Kimi no Na wa.]",
+      "date": "2027-03-08",
+      "time": "15:30",
+      "dateTime": "2027-03-08T15:30:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-08T17:16:00",
+      "format": "4k sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629385/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Tender Loving Care",
+      "date": "2027-03-08",
+      "time": "18:00",
+      "dateTime": "2027-03-08T18:00:00",
+      "runtimeMinutes": 108,
+      "endDateTime": "2027-03-08T19:48:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629395/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Daisies (Sedmikrásky)",
+      "date": "2027-03-08",
+      "time": "18:20",
+      "dateTime": "2027-03-08T18:20:00",
+      "runtimeMinutes": 76,
+      "endDateTime": "2027-03-08T19:36:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629394/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Thelma & Louise",
+      "date": "2027-03-08",
+      "time": "20:25",
+      "dateTime": "2027-03-08T20:25:00",
+      "runtimeMinutes": 130,
+      "endDateTime": "2027-03-08T22:35:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629393/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Lady Bird",
+      "date": "2027-03-08",
+      "time": "20:45",
+      "dateTime": "2027-03-08T20:45:00",
+      "runtimeMinutes": 94,
+      "endDateTime": "2027-03-08T22:19:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629379/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Departed",
+      "date": "2027-03-09",
+      "time": "12:15",
+      "dateTime": "2027-03-09T12:15:00",
+      "runtimeMinutes": 151,
+      "endDateTime": "2027-03-09T14:46:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629403/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Blair Witch Project",
+      "date": "2027-03-09",
+      "time": "12:45",
+      "dateTime": "2027-03-09T12:45:00",
+      "runtimeMinutes": 81,
+      "endDateTime": "2027-03-09T14:06:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629401/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Dog Day Afternoon",
+      "date": "2027-03-09",
+      "time": "15:00",
+      "dateTime": "2027-03-09T15:00:00",
+      "runtimeMinutes": 125,
+      "endDateTime": "2027-03-09T17:05:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629400/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Obsession (2026)",
+      "date": "2027-03-09",
+      "time": "15:40",
+      "dateTime": "2027-03-09T15:40:00",
+      "runtimeMinutes": 108,
+      "endDateTime": "2027-03-09T17:28:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629402/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Dr. Strangelove",
+      "date": "2027-03-09",
+      "time": "18:00",
+      "dateTime": "2027-03-09T18:00:00",
+      "runtimeMinutes": 95,
+      "endDateTime": "2027-03-09T19:35:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629399/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Digger",
+      "date": "2027-03-09",
+      "time": "20:30",
+      "dateTime": "2027-03-09T20:30:00",
+      "runtimeMinutes": 129,
+      "endDateTime": "2027-03-09T22:39:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629398/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Mystery Movie",
       "date": "2027-03-09",
       "time": "20:50",
@@ -16206,6 +16008,149 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Cabaret",
+      "date": "2027-03-10",
+      "time": "12:45",
+      "dateTime": "2027-03-10T12:45:00",
+      "runtimeMinutes": 123,
+      "endDateTime": "2027-03-10T14:48:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629404/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Holy Mountain",
+      "date": "2027-03-10",
+      "time": "15:40",
+      "dateTime": "2027-03-10T15:40:00",
+      "runtimeMinutes": 115,
+      "endDateTime": "2027-03-10T17:35:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629406/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Aparajito",
+      "date": "2027-03-10",
+      "time": "18:00",
+      "dateTime": "2027-03-10T18:00:00",
+      "runtimeMinutes": 110,
+      "endDateTime": "2027-03-10T19:50:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629407/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Rebels of the Neon God",
+      "date": "2027-03-10",
+      "time": "20:40",
+      "dateTime": "2027-03-10T20:40:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-10T22:26:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629372/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Your Name [Kimi no Na wa.]",
+      "date": "2027-03-10",
+      "time": "21:00",
+      "dateTime": "2027-03-10T21:00:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-10T22:46:00",
+      "format": "4k sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629386/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Alien (Theatrical Cut)",
+      "date": "2027-03-11",
+      "time": "11:40",
+      "dateTime": "2027-03-11T11:40:00",
+      "runtimeMinutes": 117,
+      "endDateTime": "2027-03-11T13:37:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629413/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Furious",
+      "date": "2027-03-11",
+      "time": "12:00",
+      "dateTime": "2027-03-11T12:00:00",
+      "runtimeMinutes": 114,
+      "endDateTime": "2027-03-11T13:54:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629408/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Odyssey",
+      "date": "2027-03-11",
+      "time": "14:20",
+      "dateTime": "2027-03-11T14:20:00",
+      "runtimeMinutes": 173,
+      "endDateTime": "2027-03-11T17:13:00",
+      "format": "70mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629412/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Rebels of the Neon God",
+      "date": "2027-03-11",
+      "time": "14:45",
+      "dateTime": "2027-03-11T14:45:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-11T16:31:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629373/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Manhunter : The Final Cut",
+      "date": "2027-03-11",
+      "time": "18:00",
+      "dateTime": "2027-03-11T18:00:00",
+      "runtimeMinutes": 119,
+      "endDateTime": "2027-03-11T19:59:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629409/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Robocop - Director's Cut",
+      "date": "2027-03-11",
+      "time": "20:45",
+      "dateTime": "2027-03-11T20:45:00",
+      "runtimeMinutes": 103,
+      "endDateTime": "2027-03-11T22:28:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629410/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "La Haine",
+      "date": "2027-03-12",
+      "time": "11:35",
+      "dateTime": "2027-03-12T11:35:00",
+      "runtimeMinutes": 98,
+      "endDateTime": "2027-03-12T13:13:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629414/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Good Will Hunting",
+      "date": "2027-03-12",
+      "time": "12:00",
+      "dateTime": "2027-03-12T12:00:00",
+      "runtimeMinutes": 127,
+      "endDateTime": "2027-03-12T14:07:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629417/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Punch-Drunk Love",
       "date": "2027-03-12",
       "time": "14:00",
@@ -16214,6 +16159,28 @@
       "endDateTime": "2027-03-12T15:35:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629360/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Arrival",
+      "date": "2027-03-12",
+      "time": "15:05",
+      "dateTime": "2027-03-12T15:05:00",
+      "runtimeMinutes": 116,
+      "endDateTime": "2027-03-12T17:01:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629416/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Trainspotting - 30th Anniversary",
+      "date": "2027-03-12",
+      "time": "16:20",
+      "dateTime": "2027-03-12T16:20:00",
+      "runtimeMinutes": 93,
+      "endDateTime": "2027-03-12T17:53:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629415/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -16261,6 +16228,28 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Your Name [Kimi no Na wa.]",
+      "date": "2027-03-13",
+      "time": "11:30",
+      "dateTime": "2027-03-13T11:30:00",
+      "runtimeMinutes": 106,
+      "endDateTime": "2027-03-13T13:16:00",
+      "format": "4k sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629420/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Aladdin",
+      "date": "2027-03-13",
+      "time": "12:00",
+      "dateTime": "2027-03-13T12:00:00",
+      "runtimeMinutes": 90,
+      "endDateTime": "2027-03-13T13:30:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629419/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Cameron Winter at Carnegie Hall",
       "date": "2027-03-13",
       "time": "14:00",
@@ -16269,6 +16258,39 @@
       "endDateTime": "2027-03-13T15:11:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629355/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Perfect Days",
+      "date": "2027-03-13",
+      "time": "14:30",
+      "dateTime": "2027-03-13T14:30:00",
+      "runtimeMinutes": 125,
+      "endDateTime": "2027-03-13T16:35:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629423/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Possession",
+      "date": "2027-03-13",
+      "time": "16:00",
+      "dateTime": "2027-03-13T16:00:00",
+      "runtimeMinutes": 124,
+      "endDateTime": "2027-03-13T18:04:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629421/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Good Will Hunting",
+      "date": "2027-03-13",
+      "time": "17:30",
+      "dateTime": "2027-03-13T17:30:00",
+      "runtimeMinutes": 127,
+      "endDateTime": "2027-03-13T19:37:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629418/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -16283,6 +16305,61 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Scream",
+      "date": "2027-03-13",
+      "time": "20:30",
+      "dateTime": "2027-03-13T20:30:00",
+      "runtimeMinutes": 111,
+      "endDateTime": "2027-03-13T22:21:00",
+      "format": "35mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629424/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "In The Mood For Love",
+      "date": "2027-03-13",
+      "time": "20:50",
+      "dateTime": "2027-03-13T20:50:00",
+      "runtimeMinutes": 98,
+      "endDateTime": "2027-03-13T22:28:00",
+      "format": "4k",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629422/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "All About Eve",
+      "date": "2027-03-14",
+      "time": "11:45",
+      "dateTime": "2027-03-14T11:45:00",
+      "runtimeMinutes": 137,
+      "endDateTime": "2027-03-14T14:02:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629426/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "The Odyssey",
+      "date": "2027-03-14",
+      "time": "12:00",
+      "dateTime": "2027-03-14T12:00:00",
+      "runtimeMinutes": 173,
+      "endDateTime": "2027-03-14T14:53:00",
+      "format": "70mm",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629425/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Suzume",
+      "date": "2027-03-14",
+      "time": "14:45",
+      "dateTime": "2027-03-14T14:45:00",
+      "runtimeMinutes": 122,
+      "endDateTime": "2027-03-14T16:47:00",
+      "format": "sub",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629427/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Cameron Winter at Carnegie Hall",
       "date": "2027-03-14",
       "time": "15:45",
@@ -16291,6 +16368,17 @@
       "endDateTime": "2027-03-14T16:56:00",
       "format": "35mm",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629357/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Judas and the Black Messiah",
+      "date": "2027-03-14",
+      "time": "17:30",
+      "dateTime": "2027-03-14T17:30:00",
+      "runtimeMinutes": 125,
+      "endDateTime": "2027-03-14T19:35:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629428/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -16313,6 +16401,17 @@
       "endDateTime": "2027-03-14T22:27:00",
       "format": "4k",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629359/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "Parasite",
+      "date": "2027-03-14",
+      "time": "20:20",
+      "dateTime": "2027-03-14T20:20:00",
+      "runtimeMinutes": 132,
+      "endDateTime": "2027-03-14T22:32:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629429/"
     },
     {
       "cinema": "Rio Cinema",
@@ -16494,7 +16593,7 @@
   "errors": [
     {
       "fetcher": "fetchCineworldO2Greenwich",
-      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-08?attr=&lang=en_GB"
+      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-09?attr=&lang=en_GB"
     },
     {
       "fetcher": "fetchVueWestfieldStratford",
