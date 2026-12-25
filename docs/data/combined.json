@@ -1,391 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:17:38.505Z",
+  "generatedAt": "2026-12-25T11:26:27.452Z",
   "showings": [
-    {
-      "cinema": "The Castle Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-24",
-      "time": "10:45",
-      "dateTime": "2026-12-24T10:45:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-24T12:34:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18658/show"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "11:00",
-      "dateTime": "2026-12-24T11:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T13:30:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18513/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "11:30",
-      "dateTime": "2026-12-24T11:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T14:00:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122979/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "13:00",
-      "dateTime": "2026-12-24T13:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T15:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122861/seats"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "DUNE: PART 3",
-      "date": "2026-12-24",
-      "time": "13:00",
-      "dateTime": "2026-12-24T13:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T15:30:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281058.TcsSection_936"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "13:05",
-      "dateTime": "2026-12-24T13:05:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T15:36:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15188"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "13:15",
-      "dateTime": "2026-12-24T13:15:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T15:46:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14682"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "The Muppet Christmas Carol",
-      "date": "2026-12-24",
-      "time": "13:15",
-      "dateTime": "2026-12-24T13:15:00",
-      "runtimeMinutes": 85,
-      "endDateTime": "2026-12-24T14:40:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18659/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "13:30",
-      "dateTime": "2026-12-24T13:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T16:00:00",
-      "format": "HOHSub, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124885/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-24",
-      "time": "13:40",
-      "dateTime": "2026-12-24T13:40:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-24T16:34:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124887/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "13:40",
-      "dateTime": "2026-12-24T13:40:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T16:11:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14974"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "14:00",
-      "dateTime": "2026-12-24T14:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T16:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122860/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "14:00",
-      "dateTime": "2026-12-24T14:00:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T16:31:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14683"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2026-12-24",
-      "time": "14:05",
-      "dateTime": "2026-12-24T14:05:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-24T15:58:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14968"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "14:15",
-      "dateTime": "2026-12-24T14:15:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T16:45:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18514/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "HEXED",
-      "date": "2026-12-24",
-      "time": "14:15",
-      "dateTime": "2026-12-24T14:15:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-24T16:04:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3380579.TcsSection_1299"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "It's A Wonderful Life",
-      "date": "2026-12-24",
-      "time": "14:20",
-      "dateTime": "2026-12-24T14:20:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-24T16:31:00",
-      "format": "2D, reDiscover",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-123870/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-24",
-      "time": "14:30",
-      "dateTime": "2026-12-24T14:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-24T17:05:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125209/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "15:00",
-      "dateTime": "2026-12-24T15:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T17:30:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122978/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Die Hard",
-      "date": "2026-12-24",
-      "time": "15:15",
-      "dateTime": "2026-12-24T15:15:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-24T17:26:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18660/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "16:30",
-      "dateTime": "2026-12-24T16:30:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T19:01:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14676"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "16:45",
-      "dateTime": "2026-12-24T16:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T19:15:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122859/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "It�s A Wonderful Life - 80th Anniversary",
-      "date": "2026-12-24",
-      "time": "16:45",
-      "dateTime": "2026-12-24T16:45:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-24T18:55:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15111"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-24",
-      "time": "16:45",
-      "dateTime": "2026-12-24T16:45:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-24T19:39:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14970"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "IT'S A WONDERFUL LIFE",
-      "date": "2026-12-24",
-      "time": "16:45",
-      "dateTime": "2026-12-24T16:45:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-24T18:55:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472107.TcsSection_1299"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "17:00",
-      "dateTime": "2026-12-24T17:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T19:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122863/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "17:00",
-      "dateTime": "2026-12-24T17:00:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-24T19:31:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15189"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "I See Buildings Fall Like Lightning",
-      "date": "2026-12-24",
-      "time": "17:20",
-      "dateTime": "2026-12-24T17:20:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2026-12-24T19:10:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15237"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Die Hard",
-      "date": "2026-12-24",
-      "time": "17:30",
-      "dateTime": "2026-12-24T17:30:00",
-      "runtimeMinutes": 133,
-      "endDateTime": "2026-12-24T19:43:00",
-      "format": "2D, reDiscover",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124888/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-24",
-      "time": "17:30",
-      "dateTime": "2026-12-24T17:30:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-24T20:24:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125207/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "17:30",
-      "dateTime": "2026-12-24T17:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T20:00:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18515/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-24",
-      "time": "18:00",
-      "dateTime": "2026-12-24T18:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T20:30:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122858/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "It's a Wonderful Life + Mulled Wine & Festive Cake",
-      "date": "2026-12-24",
-      "time": "18:00",
-      "dateTime": "2026-12-24T18:00:00",
-      "runtimeMinutes": 131,
-      "endDateTime": "2026-12-24T20:11:00",
-      "format": "2D, reDiscover",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-123869/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Love Actually",
-      "date": "2026-12-24",
-      "time": "18:00",
-      "dateTime": "2026-12-24T18:00:00",
-      "runtimeMinutes": 135,
-      "endDateTime": "2026-12-24T20:15:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18661/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-24",
-      "time": "18:30",
-      "dateTime": "2026-12-24T18:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-24T21:00:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-122977/seats"
-    },
     {
       "cinema": "Picturehouse Central",
       "film": "Wildwood",
@@ -803,17 +418,6 @@
       "endDateTime": "2026-12-26T19:41:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=14980"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Amelie - 25th Anniversary",
-      "date": "2026-12-26",
-      "time": "17:15",
-      "dateTime": "2026-12-26T17:15:00",
-      "runtimeMinutes": 123,
-      "endDateTime": "2026-12-26T19:18:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628568/"
     },
     {
       "cinema": "Genesis Cinema",
@@ -8450,17 +8054,6 @@
       "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18759/show"
     },
     {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-06",
-      "time": "11:50",
-      "dateTime": "2027-01-06T11:50:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-06T13:50:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125136/seats"
-    },
-    {
       "cinema": "Prince Charles Cinema",
       "film": "Querelle",
       "date": "2027-01-06",
@@ -8780,17 +8373,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125307/seats"
     },
     {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-06",
-      "time": "17:10",
-      "dateTime": "2027-01-06T17:10:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-06T19:41:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15229"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Werwulf",
       "date": "2027-01-06",
@@ -8844,6 +8426,17 @@
       "endDateTime": null,
       "format": "Cinema 1",
       "bookingUrl": "https://www.ica.art/films/high-and-low"
+    },
+    {
+      "cinema": "Genesis Cinema",
+      "film": "Avengers: Doomsday",
+      "date": "2027-01-06",
+      "time": "17:30",
+      "dateTime": "2027-01-06T17:30:00",
+      "runtimeMinutes": 151,
+      "endDateTime": "2027-01-06T20:01:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15229"
     },
     {
       "cinema": "Genesis Cinema",
@@ -12025,6 +11618,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628752/"
     },
     {
+      "cinema": "Genesis Cinema",
+      "film": "Small, Slow But Steady + Q&A presented by Yellow Magic Cinema",
+      "date": "2027-01-18",
+      "time": "18:00",
+      "dateTime": "2027-01-18T18:00:00",
+      "runtimeMinutes": 99,
+      "endDateTime": "2027-01-18T19:39:00",
+      "format": null,
+      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15275"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Apocalypse Now : Final Cut",
       "date": "2027-01-18",
@@ -14280,6 +13884,17 @@
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628943/"
     },
     {
+      "cinema": "The Castle Cinema",
+      "film": "Pitchblack Playback: Fleetwood Mac 'Rumours' (5.1 Mix) (50th Anniversary)",
+      "date": "2027-02-04",
+      "time": "21:00",
+      "dateTime": "2027-02-04T21:00:00",
+      "runtimeMinutes": 54,
+      "endDateTime": "2027-02-04T21:54:00",
+      "format": "S1",
+      "bookingUrl": "https://thecastlecinema.com/bookings/18777/"
+    },
+    {
       "cinema": "Prince Charles Cinema",
       "film": "Days Of Being Wild",
       "date": "2027-02-05",
@@ -14839,6 +14454,17 @@
       "endDateTime": "2027-02-09T22:17:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628982/"
+    },
+    {
+      "cinema": "The Castle Cinema",
+      "film": "Pitchblack Playback: ROSALÍA 'LUX' (Complete Works)",
+      "date": "2027-02-09",
+      "time": "21:00",
+      "dateTime": "2027-02-09T21:00:00",
+      "runtimeMinutes": 70,
+      "endDateTime": "2027-02-09T22:10:00",
+      "format": "S1",
+      "bookingUrl": "https://thecastlecinema.com/bookings/18778/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -18054,6 +17680,17 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Twin Peaks : Season 1 Marathon",
+      "date": "2027-03-26",
+      "time": "11:30",
+      "dateTime": "2027-03-26T11:30:00",
+      "runtimeMinutes": 453,
+      "endDateTime": "2027-03-26T19:03:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629470/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "Mystery B-Movie",
       "date": "2027-03-26",
       "time": "18:15",
@@ -18155,7 +17792,7 @@
   "errors": [
     {
       "fetcher": "fetchCineworldO2Greenwich",
-      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-14?attr=&lang=en_GB"
+      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-15?attr=&lang=en_GB"
     },
     {
       "fetcher": "fetchVueWestfieldStratford",
