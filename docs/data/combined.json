@@ -1,501 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:02:45.728Z",
+  "generatedAt": "2027-01-01T12:23:09.923Z",
   "showings": [
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2026-12-31",
-      "time": "12:15",
-      "dateTime": "2026-12-31T12:15:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2026-12-31T14:09:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124907/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "12:30",
-      "dateTime": "2026-12-31T12:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T15:00:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125217/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "12:30",
-      "dateTime": "2026-12-31T12:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T15:00:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18713/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-31",
-      "time": "12:45",
-      "dateTime": "2026-12-31T12:45:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-31T14:42:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125276/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Coward",
-      "date": "2026-12-31",
-      "time": "12:45",
-      "dateTime": "2026-12-31T12:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-31T14:52:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18705/show"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "When Harry Met Sally",
-      "date": "2026-12-31",
-      "time": "13:30",
-      "dateTime": "2026-12-31T13:30:00",
-      "runtimeMinutes": 95,
-      "endDateTime": "2026-12-31T15:05:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628440/"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-31",
-      "time": "13:35",
-      "dateTime": "2026-12-31T13:35:00",
-      "runtimeMinutes": 175,
-      "endDateTime": "2026-12-31T16:30:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3898001"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "13:40",
-      "dateTime": "2026-12-31T13:40:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T16:10:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3896601"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "DUNE: PART 3",
-      "date": "2026-12-31",
-      "time": "14:00",
-      "dateTime": "2026-12-31T14:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T16:30:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471949.TcsSection_936"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-31",
-      "time": "14:10",
-      "dateTime": "2026-12-31T14:10:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-31T16:41:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15213"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "HEXED",
-      "date": "2026-12-31",
-      "time": "14:15",
-      "dateTime": "2026-12-31T14:15:00",
-      "runtimeMinutes": 109,
-      "endDateTime": "2026-12-31T16:04:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471953.TcsSection_1299"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2026-12-31",
-      "time": "14:20",
-      "dateTime": "2026-12-31T14:20:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2026-12-31T16:13:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15065"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "14:30",
-      "dateTime": "2026-12-31T14:30:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-31T17:01:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15066"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Jumanji: Open World",
-      "date": "2026-12-31",
-      "time": "14:50",
-      "dateTime": "2026-12-31T14:50:00",
-      "runtimeMinutes": 126,
-      "endDateTime": "2026-12-31T16:56:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15060"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-31",
-      "time": "15:00",
-      "dateTime": "2026-12-31T15:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-31T17:54:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125039/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-31",
-      "time": "15:10",
-      "dateTime": "2026-12-31T15:10:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T17:40:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124173/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "When Harry Met Sally...",
-      "date": "2026-12-31",
-      "time": "15:10",
-      "dateTime": "2026-12-31T15:10:00",
-      "runtimeMinutes": 92,
-      "endDateTime": "2026-12-31T16:42:00",
-      "format": "2D, reDiscover",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125347/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Paper Tiger",
-      "date": "2026-12-31",
-      "time": "15:20",
-      "dateTime": "2026-12-31T15:20:00",
-      "runtimeMinutes": 115,
-      "endDateTime": "2026-12-31T17:15:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15067"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2026-12-31",
-      "time": "15:30",
-      "dateTime": "2026-12-31T15:30:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-31T18:05:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125048/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "La Gradiva",
-      "date": "2026-12-31",
-      "time": "15:30",
-      "dateTime": "2026-12-31T15:30:00",
-      "runtimeMinutes": 145,
-      "endDateTime": "2026-12-31T17:55:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18706/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2026-12-31",
-      "time": "15:40",
-      "dateTime": "2026-12-31T15:40:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2026-12-31T17:34:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125045/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "15:45",
-      "dateTime": "2026-12-31T15:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T18:15:00",
-      "format": "HOHSub, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124901/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Paper Tiger",
-      "date": "2026-12-31",
-      "time": "15:45",
-      "dateTime": "2026-12-31T15:45:00",
-      "runtimeMinutes": 115,
-      "endDateTime": "2026-12-31T17:40:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18707/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Phantom Thread",
-      "date": "2026-12-31",
-      "time": "15:55",
-      "dateTime": "2026-12-31T15:55:00",
-      "runtimeMinutes": 130,
-      "endDateTime": "2026-12-31T18:05:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628463/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Club Kid - Preview",
-      "date": "2026-12-31",
-      "time": "16:00",
-      "dateTime": "2026-12-31T16:00:00",
-      "runtimeMinutes": 122,
-      "endDateTime": "2026-12-31T18:02:00",
-      "format": "2D, Preview",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-123857/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-31",
-      "time": "16:50",
-      "dateTime": "2026-12-31T16:50:00",
-      "runtimeMinutes": 175,
-      "endDateTime": "2026-12-31T19:45:00",
-      "format": "CAP, AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897402"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2026-12-31",
-      "time": "17:00",
-      "dateTime": "2026-12-31T17:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-31T19:54:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15063"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "Preview: LA GRADIVA",
-      "date": "2026-12-31",
-      "time": "17:00",
-      "dateTime": "2026-12-31T17:00:00",
-      "runtimeMinutes": 144,
-      "endDateTime": "2026-12-31T19:24:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472103.TcsSection_1299"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "La Bola Negra",
-      "date": "2026-12-31",
-      "time": "17:05",
-      "dateTime": "2026-12-31T17:05:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2026-12-31T19:40:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3897401"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-31",
-      "time": "17:30",
-      "dateTime": "2026-12-31T17:30:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-31T20:01:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15212"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2026-12-31",
-      "time": "17:40",
-      "dateTime": "2026-12-31T17:40:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2026-12-31T20:34:00",
-      "format": "2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125041/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "17:45",
-      "dateTime": "2026-12-31T17:45:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2026-12-31T20:16:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15061"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Jumanji: Open World",
-      "date": "2026-12-31",
-      "time": "17:50",
-      "dateTime": "2026-12-31T17:50:00",
-      "runtimeMinutes": 126,
-      "endDateTime": "2026-12-31T19:56:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15286"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "18:00",
-      "dateTime": "2026-12-31T18:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T20:30:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3850803"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Coward",
-      "date": "2026-12-31",
-      "time": "18:00",
-      "dateTime": "2026-12-31T18:00:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-31T20:07:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15318"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "18:15",
-      "dateTime": "2026-12-31T18:15:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T20:45:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18708/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2026-12-31",
-      "time": "18:30",
-      "dateTime": "2026-12-31T18:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T21:00:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124172/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Gradiva",
-      "date": "2026-12-31",
-      "time": "18:30",
-      "dateTime": "2026-12-31T18:30:00",
-      "runtimeMinutes": 144,
-      "endDateTime": "2026-12-31T20:54:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125275/seats"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Coward",
-      "date": "2026-12-31",
-      "time": "18:30",
-      "dateTime": "2026-12-31T18:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-31T20:37:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18709/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Trading Places",
-      "date": "2026-12-31",
-      "time": "18:35",
-      "dateTime": "2026-12-31T18:35:00",
-      "runtimeMinutes": 116,
-      "endDateTime": "2026-12-31T20:31:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628464/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2026-12-31",
-      "time": "18:45",
-      "dateTime": "2026-12-31T18:45:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2026-12-31T21:15:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125218/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2026-12-31",
-      "time": "18:45",
-      "dateTime": "2026-12-31T18:45:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2026-12-31T20:42:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125049/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "When Harry Met Sally",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "dateTime": "2026-12-31T19:00:00",
-      "runtimeMinutes": 95,
-      "endDateTime": "2026-12-31T20:35:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627797/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Coward",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "dateTime": "2026-12-31T19:00:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2026-12-31T21:07:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125273/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "dateTime": "2026-12-31T19:00:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2026-12-31T20:54:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125046/seats"
-    },
     {
       "cinema": "The Castle Cinema",
       "film": "Silver Screenings: Remember the Night (1940)",
@@ -627,17 +132,6 @@
       "endDateTime": "2027-01-01T16:50:00",
       "format": "2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124174/seats"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "14:30",
-      "dateTime": "2027-01-01T14:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T16:37:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D07818BB4-C3AA-4F61-AE9B-DC3324BE91DF%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "Genesis Cinema",
@@ -1058,17 +552,6 @@
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15079"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Pink Flamingos",
-      "date": "2027-01-01",
-      "time": "20:15",
-      "dateTime": "2027-01-01T20:15:00",
-      "runtimeMinutes": 108,
-      "endDateTime": "2027-01-01T22:03:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628546/"
-    },
-    {
       "cinema": "Barbican Cinema",
       "film": "Dune: Part Three",
       "date": "2027-01-01",
@@ -1267,17 +750,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125066/seats"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Coyote vs. Acme",
-      "date": "2027-01-02",
-      "time": "12:00",
-      "dateTime": "2027-01-02T12:00:00",
-      "runtimeMinutes": 103,
-      "endDateTime": "2027-01-02T13:43:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628551/"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Dune: Part Three",
       "date": "2027-01-02",
@@ -1309,17 +781,6 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Coward",
-      "date": "2027-01-02",
-      "time": "12:15",
-      "dateTime": "2027-01-02T12:15:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-02T14:22:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D25564F90-8E5E-42F2-B164-5E9DA96F2F14%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -2368,17 +1829,6 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "Wild Horse Nine",
-      "date": "2027-01-03",
-      "time": "15:00",
-      "dateTime": "2027-01-03T15:00:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2027-01-03T16:57:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628591/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
       "film": "Woman In The Dunes",
       "date": "2027-01-03",
       "time": "15:20",
@@ -2585,17 +2035,6 @@
       "endDateTime": "2027-01-03T19:30:00",
       "format": "2D",
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125074/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Nirvanna the Band the Show the Movie",
-      "date": "2027-01-03",
-      "time": "17:40",
-      "dateTime": "2027-01-03T17:40:00",
-      "runtimeMinutes": 100,
-      "endDateTime": "2027-01-03T19:20:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628562/"
     },
     {
       "cinema": "Genesis Cinema",
@@ -4095,7 +3534,7 @@
     },
     {
       "cinema": "Prince Charles Cinema",
-      "film": "Enter The Dragon",
+      "film": "Enter The Dragon (Uncut)",
       "date": "2027-01-05",
       "time": "18:00",
       "dateTime": "2027-01-05T18:00:00",
@@ -6228,17 +5667,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125230/seats"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Dire Duplicity",
-      "date": "2027-01-08",
-      "time": "20:30",
-      "dateTime": "2027-01-08T20:30:00",
-      "runtimeMinutes": 93,
-      "endDateTime": "2027-01-08T22:03:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628570/"
-    },
-    {
       "cinema": "BFI Southbank",
       "film": "Club Kid",
       "date": "2027-01-08",
@@ -6600,17 +6028,6 @@
       "endDateTime": "2027-01-10T16:26:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628755/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Project Hail Mary",
-      "date": "2027-01-10",
-      "time": "14:40",
-      "dateTime": "2027-01-10T14:40:00",
-      "runtimeMinutes": 157,
-      "endDateTime": "2027-01-10T17:17:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628678/"
     },
     {
       "cinema": "BFI Southbank",
@@ -7139,17 +6556,6 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/silent-friend"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Club Kid",
-      "date": "2027-01-12",
-      "time": "20:35",
-      "dateTime": "2027-01-12T20:35:00",
-      "runtimeMinutes": 122,
-      "endDateTime": "2027-01-12T22:37:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D2067E9A0-B702-4D2F-BF1F-09018ED5B550%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "Rio Cinema",
@@ -8536,6 +7942,17 @@
       "endDateTime": "2027-01-21T19:28:00",
       "format": "4k",
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628738/"
+    },
+    {
+      "cinema": "Barbican Cinema",
+      "film": "I, Your Mother + Selbé: One Among Many",
+      "date": "2027-01-21",
+      "time": "18:20",
+      "dateTime": "2027-01-21T18:20:00",
+      "runtimeMinutes": 91,
+      "endDateTime": "2027-01-21T19:51:00",
+      "format": null,
+      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3831401"
     },
     {
       "cinema": "Picturehouse Central",
@@ -15240,7 +14657,7 @@
   "errors": [
     {
       "fetcher": "fetchCineworldO2Greenwich",
-      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-21?attr=&lang=en_GB"
+      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-22?attr=&lang=en_GB"
     },
     {
       "fetcher": "fetchVueWestfieldStratford",
