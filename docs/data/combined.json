@@ -1,677 +1,6 @@
 {
-  "generatedAt": "2027-01-01T12:23:09.923Z",
+  "generatedAt": "2027-01-02T11:14:26.875Z",
   "showings": [
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Silver Screenings: Remember the Night (1940)",
-      "date": "2027-01-01",
-      "time": "12:00",
-      "dateTime": "2027-01-01T12:00:00",
-      "runtimeMinutes": 99,
-      "endDateTime": "2027-01-01T13:39:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18215/"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "12:10",
-      "dateTime": "2027-01-01T12:10:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T14:40:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/interstitial/free-guest/18714/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "12:30",
-      "dateTime": "2027-01-01T12:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T15:00:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124177/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "13:00",
-      "dateTime": "2027-01-01T13:00:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T15:07:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124912/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "You Can See Everything",
-      "date": "2027-01-01",
-      "time": "13:20",
-      "dateTime": "2027-01-01T13:20:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2027-01-01T16:14:00",
-      "format": "HOHSub, 2D, Picture Do",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125185/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "13:30",
-      "dateTime": "2027-01-01T13:30:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2027-01-01T15:24:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124183/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "13:40",
-      "dateTime": "2027-01-01T13:40:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T15:40:00",
-      "format": "35mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124180/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The Fall",
-      "date": "2027-01-01",
-      "time": "13:45",
-      "dateTime": "2027-01-01T13:45:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2027-01-01T15:42:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628549/"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "14:05",
-      "dateTime": "2027-01-01T14:05:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-01T16:36:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15074"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Jumanji: Open World",
-      "date": "2027-01-01",
-      "time": "14:05",
-      "dateTime": "2027-01-01T14:05:00",
-      "runtimeMinutes": 126,
-      "endDateTime": "2027-01-01T16:11:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15076"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "High and Low",
-      "date": "2027-01-01",
-      "time": "14:15",
-      "dateTime": "2027-01-01T14:15:00",
-      "runtimeMinutes": 143,
-      "endDateTime": "2027-01-01T16:38:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125341/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "14:20",
-      "dateTime": "2027-01-01T14:20:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T16:50:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124174/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "The Cat In The Hat",
-      "date": "2027-01-01",
-      "time": "14:30",
-      "dateTime": "2027-01-01T14:30:00",
-      "runtimeMinutes": 113,
-      "endDateTime": "2027-01-01T16:23:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15075"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "PAPER TIGER",
-      "date": "2027-01-01",
-      "time": "14:30",
-      "dateTime": "2027-01-01T14:30:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2027-01-01T16:24:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471991.TcsSection_1299"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "14:40",
-      "dateTime": "2027-01-01T14:40:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-01T17:11:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15214"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "La Gradiva",
-      "date": "2027-01-01",
-      "time": "14:45",
-      "dateTime": "2027-01-01T14:45:00",
-      "runtimeMinutes": 145,
-      "endDateTime": "2027-01-01T17:10:00",
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3900201"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "14:45",
-      "dateTime": "2027-01-01T14:45:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T16:45:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18715/"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "WERWULF",
-      "date": "2027-01-01",
-      "time": "14:45",
-      "dateTime": "2027-01-01T14:45:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T16:45:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471985.TcsSection_936"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "15:00",
-      "dateTime": "2027-01-01T15:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3902601"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "15:00",
-      "dateTime": "2027-01-01T15:00:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T17:00:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15073"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "La Gradiva",
-      "date": "2027-01-01",
-      "time": "15:15",
-      "dateTime": "2027-01-01T15:15:00",
-      "runtimeMinutes": 145,
-      "endDateTime": "2027-01-01T17:40:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18716/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "16:00",
-      "dateTime": "2027-01-01T16:00:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T18:30:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124176/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Gradiva",
-      "date": "2027-01-01",
-      "time": "16:00",
-      "dateTime": "2027-01-01T16:00:00",
-      "runtimeMinutes": 144,
-      "endDateTime": "2027-01-01T18:24:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125279/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2027-01-01",
-      "time": "16:15",
-      "dateTime": "2027-01-01T16:15:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2027-01-01T18:50:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124911/seats"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Ken Russell's The Devils: The Director's Cut",
-      "date": "2027-01-01",
-      "time": "16:25",
-      "dateTime": "2027-01-01T16:25:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2027-01-01T18:19:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629117/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "16:50",
-      "dateTime": "2027-01-01T16:50:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T18:50:00",
-      "format": "35mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124179/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "17:00",
-      "dateTime": "2027-01-01T17:00:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-01T19:31:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15071"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "17:15",
-      "dateTime": "2027-01-01T17:15:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2027-01-01T19:09:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124182/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "17:15",
-      "dateTime": "2027-01-01T17:15:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-01T19:46:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15216"
-    },
-    {
-      "cinema": "Rio Cinema",
-      "film": "COWARD",
-      "date": "2027-01-01",
-      "time": "17:15",
-      "dateTime": "2027-01-01T17:15:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T19:22:00",
-      "format": null,
-      "bookingUrl": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471993.TcsSection_1299"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "17:25",
-      "dateTime": "2027-01-01T17:25:00",
-      "runtimeMinutes": 115,
-      "endDateTime": "2027-01-01T19:20:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15077"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "17:30",
-      "dateTime": "2027-01-01T17:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T19:37:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D3797DC4F-2C98-48E7-882C-26932BDD9530%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "17:45",
-      "dateTime": "2027-01-01T17:45:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T19:45:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124909/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "17:45",
-      "dateTime": "2027-01-01T17:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T19:52:00",
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3899202"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "17:45",
-      "dateTime": "2027-01-01T17:45:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T19:52:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15239"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Power Trip",
-      "date": "2027-01-01",
-      "time": "17:50",
-      "dateTime": "2027-01-01T17:50:00",
-      "runtimeMinutes": 26,
-      "endDateTime": "2027-01-01T18:16:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124111/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "17:50",
-      "dateTime": "2027-01-01T17:50:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": "AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3899002"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Werwulf [35mm]",
-      "date": "2027-01-01",
-      "time": "18:00",
-      "dateTime": "2027-01-01T18:00:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3903201"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "18:00",
-      "dateTime": "2027-01-01T18:00:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T20:00:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15003"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "18:00",
-      "dateTime": "2027-01-01T18:00:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T20:00:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18717/"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Crossplot",
-      "date": "2027-01-01",
-      "time": "18:10",
-      "dateTime": "2027-01-01T18:10:00",
-      "runtimeMinutes": 96,
-      "endDateTime": "2027-01-01T19:46:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D9A9B8068-126C-4C51-9B8C-B96DBB20F546%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "18:20",
-      "dateTime": "2027-01-01T18:20:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T20:27:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18718/"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Short Cuts",
-      "date": "2027-01-01",
-      "time": "19:05",
-      "dateTime": "2027-01-01T19:05:00",
-      "runtimeMinutes": 188,
-      "endDateTime": "2027-01-01T22:13:00",
-      "format": "35mm",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629118/"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Avengers: Doomsday",
-      "date": "2027-01-01",
-      "time": "19:15",
-      "dateTime": "2027-01-01T19:15:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T21:45:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124112/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "19:20",
-      "dateTime": "2027-01-01T19:20:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T21:27:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124913/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "19:30",
-      "dateTime": "2027-01-01T19:30:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T22:00:00",
-      "format": "70mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124175/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "La Bola Negra",
-      "date": "2027-01-01",
-      "time": "19:45",
-      "dateTime": "2027-01-01T19:45:00",
-      "runtimeMinutes": 155,
-      "endDateTime": "2027-01-01T22:20:00",
-      "format": "Sub Cinema, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125184/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "19:50",
-      "dateTime": "2027-01-01T19:50:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T21:50:00",
-      "format": "35mm, 2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124178/seats"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "dateTime": "2027-01-01T20:00:00",
-      "runtimeMinutes": 114,
-      "endDateTime": "2027-01-01T21:54:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124181/seats"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "You Can See Everything",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "dateTime": "2027-01-01T20:00:00",
-      "runtimeMinutes": 174,
-      "endDateTime": "2027-01-01T22:54:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15079"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "20:15",
-      "dateTime": "2027-01-01T20:15:00",
-      "runtimeMinutes": 150,
-      "endDateTime": "2027-01-01T22:45:00",
-      "format": "CAP, AD",
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3904602"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Dune: Part Three",
-      "date": "2027-01-01",
-      "time": "20:20",
-      "dateTime": "2027-01-01T20:20:00",
-      "runtimeMinutes": 151,
-      "endDateTime": "2027-01-01T22:51:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15072"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "La Gradiva",
-      "date": "2027-01-01",
-      "time": "20:25",
-      "dateTime": "2027-01-01T20:25:00",
-      "runtimeMinutes": 145,
-      "endDateTime": "2027-01-01T22:50:00",
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3898801"
-    },
-    {
-      "cinema": "BFI Southbank",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "20:30",
-      "dateTime": "2027-01-01T20:30:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T22:37:00",
-      "format": null,
-      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D36998FA9-AF38-4FF6-B3D3-9346E4E5B74D%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Coward",
-      "date": "2027-01-01",
-      "time": "20:35",
-      "dateTime": "2027-01-01T20:35:00",
-      "runtimeMinutes": 127,
-      "endDateTime": "2027-01-01T22:42:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15238"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "20:40",
-      "dateTime": "2027-01-01T20:40:00",
-      "runtimeMinutes": 115,
-      "endDateTime": "2027-01-01T22:35:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15078"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "20:45",
-      "dateTime": "2027-01-01T20:45:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T22:45:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-124910/seats"
-    },
-    {
-      "cinema": "Barbican Cinema",
-      "film": "Werwulf [35mm]",
-      "date": "2027-01-01",
-      "time": "20:45",
-      "dateTime": "2027-01-01T20:45:00",
-      "runtimeMinutes": null,
-      "endDateTime": null,
-      "format": null,
-      "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3903401"
-    },
-    {
-      "cinema": "Genesis Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "20:50",
-      "dateTime": "2027-01-01T20:50:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T22:50:00",
-      "format": null,
-      "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15004"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Werwulf",
-      "date": "2027-01-01",
-      "time": "20:50",
-      "dateTime": "2027-01-01T20:50:00",
-      "runtimeMinutes": 120,
-      "endDateTime": "2027-01-01T22:50:00",
-      "format": "S1",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18719/"
-    },
-    {
-      "cinema": "The Castle Cinema",
-      "film": "Paper Tiger",
-      "date": "2027-01-01",
-      "time": "21:00",
-      "dateTime": "2027-01-01T21:00:00",
-      "runtimeMinutes": 115,
-      "endDateTime": "2027-01-01T22:55:00",
-      "format": "S2",
-      "bookingUrl": "https://thecastlecinema.com/bookings/18720/"
-    },
     {
       "cinema": "The Castle Cinema",
       "film": "Werwulf",
@@ -693,17 +22,6 @@
       "endDateTime": "2027-01-02T12:27:00",
       "format": "S2",
       "bookingUrl": "https://thecastlecinema.com/interstitial/pwyc/18722/show"
-    },
-    {
-      "cinema": "Picturehouse Central",
-      "film": "Wild Horse Nine",
-      "date": "2027-01-02",
-      "time": "11:10",
-      "dateTime": "2027-01-02T11:10:00",
-      "runtimeMinutes": 117,
-      "endDateTime": "2027-01-02T13:07:00",
-      "format": "2D",
-      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125281/seats"
     },
     {
       "cinema": "Picturehouse Central",
@@ -781,6 +99,17 @@
       "endDateTime": null,
       "format": "Cinema 2",
       "bookingUrl": "https://www.ica.art/films/the-best-of-all-worlds-7762"
+    },
+    {
+      "cinema": "BFI Southbank",
+      "film": "Coward",
+      "date": "2027-01-02",
+      "time": "12:15",
+      "dateTime": "2027-01-02T12:15:00",
+      "runtimeMinutes": 127,
+      "endDateTime": "2027-01-02T14:22:00",
+      "format": null,
+      "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D25564F90-8E5E-42F2-B164-5E9DA96F2F14%26from_cinemas%3Dtrue&from_cinemas=true"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -1089,6 +418,17 @@
       "endDateTime": "2027-01-02T18:52:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15241"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
+      "film": "You Can See Everything",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "dateTime": "2027-01-02T17:00:00",
+      "runtimeMinutes": 174,
+      "endDateTime": "2027-01-02T19:54:00",
+      "format": null,
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628584/"
     },
     {
       "cinema": "Genesis Cinema",
@@ -1452,17 +792,6 @@
       "endDateTime": "2027-01-02T22:35:00",
       "format": null,
       "bookingUrl": "https://genesis.admit-one.co.uk/seats/?perfCode=15089"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "Primetime",
-      "date": "2027-01-02",
-      "time": "20:45",
-      "dateTime": "2027-01-02T20:45:00",
-      "runtimeMinutes": 110,
-      "endDateTime": "2027-01-02T22:35:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628585/"
     },
     {
       "cinema": "Genesis Cinema",
@@ -4545,17 +3874,6 @@
       "bookingUrl": "https://tickets.barbican.org.uk/choose-seats/3899801"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "Cinema Paradiso [Nuovo Cinema Paradiso]",
-      "date": "2027-01-06",
-      "time": "20:30",
-      "dateTime": "2027-01-06T20:30:00",
-      "runtimeMinutes": 124,
-      "endDateTime": "2027-01-06T22:34:00",
-      "format": "unreserved",
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629312/"
-    },
-    {
       "cinema": "Picturehouse Central",
       "film": "Werwulf",
       "date": "2027-01-06",
@@ -5601,17 +4919,6 @@
       "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125229/seats"
     },
     {
-      "cinema": "Prince Charles Cinema",
-      "film": "The History of Concrete",
-      "date": "2027-01-08",
-      "time": "18:00",
-      "dateTime": "2027-01-08T18:00:00",
-      "runtimeMinutes": 101,
-      "endDateTime": "2027-01-08T19:41:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628773/"
-    },
-    {
       "cinema": "BFI Southbank",
       "film": "Club Kid",
       "date": "2027-01-08",
@@ -5797,17 +5104,6 @@
       "endDateTime": "2027-01-09T17:02:00",
       "format": null,
       "bookingUrl": "https://whatson.bfi.org.uk/Online/login.asp?targetPage=mapSelect.asp%3FBOset%3A%3AWSmap%3A%3Aseatmap%3A%3Aperformance_ids%3D8633ECC0-5B60-488B-B363-B9C62EDD7013%26from_cinemas%3Dtrue&from_cinemas=true"
-    },
-    {
-      "cinema": "Prince Charles Cinema",
-      "film": "The History of Concrete",
-      "date": "2027-01-09",
-      "time": "15:30",
-      "dateTime": "2027-01-09T15:30:00",
-      "runtimeMinutes": 101,
-      "endDateTime": "2027-01-09T17:11:00",
-      "format": null,
-      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628774/"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -8132,6 +7428,17 @@
     },
     {
       "cinema": "Prince Charles Cinema",
+      "film": "Terminator 2 : Judgment Day",
+      "date": "2027-01-22",
+      "time": "20:45",
+      "dateTime": "2027-01-22T20:45:00",
+      "runtimeMinutes": 137,
+      "endDateTime": "2027-01-22T23:02:00",
+      "format": "4k unreserved",
+      "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629365/"
+    },
+    {
+      "cinema": "Prince Charles Cinema",
       "film": "The Odyssey",
       "date": "2027-01-23",
       "time": "11:30",
@@ -9372,6 +8679,17 @@
       "endDateTime": "2027-01-31T08:05:00",
       "format": null,
       "bookingUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628950/"
+    },
+    {
+      "cinema": "Picturehouse Central",
+      "film": "Dog Friendly: Ink",
+      "date": "2027-01-31",
+      "time": "11:00",
+      "dateTime": "2027-01-31T11:00:00",
+      "runtimeMinutes": 118,
+      "endDateTime": "2027-01-31T12:58:00",
+      "format": "2D, DogFriend",
+      "bookingUrl": "https://web.picturehouses.com/order/showtimes/022-125375/seats"
     },
     {
       "cinema": "Prince Charles Cinema",
@@ -14657,7 +13975,7 @@
   "errors": [
     {
       "fetcher": "fetchCineworldO2Greenwich",
-      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-22?attr=&lang=en_GB"
+      "reason": "Cineworld API request failed (403): https://www.cineworld.co.uk/uk/data-api-service/v1/quickbook/10108/dates/in-cinema/077/until/2027-01-23?attr=&lang=en_GB"
     },
     {
       "fetcher": "fetchVueWestfieldStratford",
